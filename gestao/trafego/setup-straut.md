@@ -10,11 +10,12 @@
 | Guilherme como administrador | ⚠️ conferir | O login da MCC é o contato@. Conferir se o e-mail pessoal do Guilherme também deve entrar como administrador. |
 | Projeto no Google Cloud | ✅ 2026-11-28 · Tráfego | "Straut Ads API", ID `straut-ads-api`, na organização strautmarketing.com. Sem faturamento e sem teste gratuito ativado. |
 | Google Ads API ativada no projeto | ✅ 2026-11-28 · Tráfego | |
-| Nível de acesso à API | ⏳ em análise | Pedido de acesso de **Exploração** enviado em 2026-11-28 (libera contas reais). Nível atual: Teste. Conferir em Cloud Console › Google Ads API › Visão geral. |
+| Nível de acesso à API | ✅ 2026-11-28 · Exploração | Aprovado no mesmo dia. Limite: 2.880 operações/dia em contas reais (basta para relatórios). Pedir o nível Básico só se faltar, com ok do Guilherme. |
 | Tela de consentimento OAuth | ✅ 2026-11-28 · Tráfego | App "Straut Tráfego (bot)", público **Interno** (só contas @strautmarketing.com, sem verificação do Google). |
 | Cliente OAuth | ✅ 2026-11-28 · Tráfego | "Trafego bot - Google Ads MCP", tipo App para computador. Chave secreta no cofre do OpenBot (`GOOGLE_ADS_OAUTH_CLIENT_SECRET`). |
-| Autorização (token) | ⛔ bloqueado | O Workspace exige reautenticação para tokens com escopo do Google Cloud, e o Google passou a pedir a criação de uma chave de acesso (passkey) na conta contato@. Depende do Guilherme. |
-| Conector MCP oficial (leitura) | ✅ instalado · ⏳ sem teste | `google-ads-mcp` 0.0.6 instalado neste computador, com as ferramentas de alteração (labels, assets) **desligadas**. Falta o token para testar e cadastrar no OpenBot. |
+| Autorização (token) | ✅ 2026-11-28 · Tráfego | Autorizado pela conta contato@ (escopos Google Ads + Cloud Platform). Token guardado fora do repositório, numa pasta protegida do computador do OpenBot. |
+| Controle de sessão do Google Cloud (Admin do Workspace) | ✅ 2026-11-28 · ok do Guilherme | Mudado de "Exigir a reautenticação (16 h, senha)" para **"Nunca exigir a reautenticação"**, para toda a organização Straut. Era o que derrubava o token do bot. Para desfazer: Admin › Segurança › Controle de sessão do Google Cloud. Se voltar a exigir, o bot perde o acesso. |
+| Conector MCP oficial (leitura) | ✅ 2026-11-28 · testado | `google-ads-mcp` 0.0.6, cadastrado no OpenBot como **google-ads-leitura**. Só 3 ferramentas de leitura (listar contas, metadados, consulta GAQL). As de alteração (labels, assets) estão **desligadas**. Teste: leitura da MCC 188-114-9042 ok (BRL, America/Sao_Paulo). |
 | Alterações pela API (fases 2 e 3) | — | Só depois da fase 1 e com ok do Guilherme. |
 
 ## A2. Meta
