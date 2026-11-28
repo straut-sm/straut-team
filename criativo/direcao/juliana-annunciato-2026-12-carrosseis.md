@@ -216,3 +216,5 @@ corte em 1080 × 1440 deixando a área do texto livre. O vermelho do 22/12 sai: 
 tinha o acento sem marca de produto.
 
 2026-11-28 · Manu: foto de procedimento só sem rosto de paciente (sem olhos, nariz e boca), mesmo que já tenha sido publicada antes.
+
+2026-11-28 · Manu: por decisão do Guilherme, os 5 carrosséis passam a ser feitos em HTML (artefato), exportados em PNG 1080 × 1440, no lugar do Canva. Piloto aprovado: 01/12, em `OpenBot/Shared/draju-carrosseis-html/0112/`. Fontes: Cormorant Garamond (texto), Kaushan Script (script), letras do ABCDE em script, ilustrações em SVG.
