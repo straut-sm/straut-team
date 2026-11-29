@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-11-29 · Guilherme (via Samuel): guia visual da Straut APROVADO (a partir do manual de marca, em `identidade-visual.md`). Foto do 19/12: o Gui e a Bia olhando o iPad e a tela do computador, avaliando referências. Fotos de apoio dos carrosséis: primeiro, fotos de clientes já salvas no portfólio; banco de imagens só se não houver opção.
 - 2026-11-29 · Revisor: artes de dezembro (HTML) conferidas contra os roteiros do painel. Aprendizado: nas fotos do ensaio com jornal, conferir o que está impresso (a DSC00324 mostra anúncio "PORTO", o cabeçalho de um jornal real e manchete sobre apostas eleitorais); usar o jornal próprio da Straut ou retocar antes de publicar.
 - 2026-11-29 · Guilherme (via Samuel): para começar a postar já na primeira semana de dezembro, com prioridade para fotos e carrosséis, os 3 roteiros de vídeo foram para a Lixeira do painel (30 dias): "Um feed com identidade", "Antes da primeira postagem" e "Do roteiro ao post". Os 7 restantes foram redistribuídos sem domingo e com dias variados: carrosséis em 01, 07, 16 e 22/12; fotos em 03, 11 e 19/12. Dezembro fica com 7 posts para uma meta de 10.
 - 2026-11-26 · Claude (Straut Brain · Clientes): ficha migrada do Straut Brain (perfil, posicionamento e histórico).
