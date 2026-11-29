@@ -1,6 +1,6 @@
 # Straut: identidade visual
 
-> Status: 🟡 **rascunho** (2026-11-29 · Manu), feito a partir do manual de marca. **Falta o ok do Guilherme.**
+> Status: ✅ **aprovado pelo Guilherme em 2026-11-29** (guia visual da Manu, feito a partir do manual de marca). Próxima revisão: 2027-02-28.
 > O guia visual é da Manu; a seção Canva é do Design.
 
 **Manual de marca:** Drive compartilhado *Social Media* › `straut` › `STRAUT` ›
