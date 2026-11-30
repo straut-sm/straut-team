@@ -220,3 +220,8 @@ tinha o acento sem marca de produto.
 2026-11-28 · Manu: por decisão do Guilherme, os 5 carrosséis passam a ser feitos em HTML (artefato), exportados em PNG 1080 × 1440, no lugar do Canva. Piloto aprovado: 01/12, em `OpenBot/Shared/draju-carrosseis-html/0112/`. Fontes: Cormorant Garamond (texto), Kaushan Script (script), letras do ABCDE em script, ilustrações em SVG.
 
 2026-11-28 · Manu: o Drive compartilhado "Social Media" tem um ensaio profissional da clínica da Dra. Ju (arquivos `Tezza-*`, busque "coolfase" ou "Tezza"), com o CoolFase e com fotos novas dela. Use essas fotos no lugar das que já se repetiram no feed. No 14/12: slide 3 com Tezza-5818 e slide 7 com Tezza-4541. A pasta "Coolfase" tem vídeos e 2 fotos com paciente no espelho; não use essas fotos.
+
+## Capas de reels (2026-11-30 · Manu)
+- Formato 1080 × 1920, no mesmo sistema dos carrosséis: foto inteira com grão leve, título em serifada mais script, dentro da área segura central.
+- Não use quadro de vídeo com texto queimado nem com rosto de paciente. Use foto limpa do ensaio da clínica (`Tezza-*` no Drive).
+- 04/12 (SPA capilar): Tezza-7268, com a Dra. Ju na porta do ID SPA. 28/11 (CoolFase): Tezza-4897, com o aparelho de frente.
