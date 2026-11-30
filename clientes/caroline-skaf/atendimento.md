@@ -24,7 +24,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Perguntas antes dos roteiros (CRM com UF, dia de produção no consultório, recesso/férias) | Cliente | Respondida em parte em 30/11: CRM 117545 (falta a UF); clínica fecha dia 19 (provável dezembro; falta a volta); gravação possível em 21/12 ou na semana anterior, ainda sem confirmar. Aguardando retorno da straut (Guilherme). Depois: respostas ao Samuel; roteiros só após a confirmação dele |
+| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta; stories de 30/11 pendentes |
 
 ## Preferências percebidas
 - _—_
