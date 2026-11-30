@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (16:25): stories da semana não enviados: respostas dela (14:01 a 14:05) seguem sem retorno da straut · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari (visto às 15h): Dra. Carol (14:01 a 14:05) informou CRM 117545 sem UF; clínica fecha dia 19, mas ela estará em SP; sugere ver a gravação na segunda, 21, ou na semana anterior, e disse que vai verificar · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:31 e a Dra. Carol respondendo às 14h · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari: lembrete (12:31, ok do Guilherme) das perguntas de 27/11 (CRM, dia de produção, recesso) · enviada, aguardando.
