@@ -7,7 +7,7 @@ Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
-| Avisos | 3 | 0 | |
+| Avisos | 3 | 1 | 2026-11-30 |
 | Sugestão: reels viral | 1 | 0 | |
 | Sugestão: stories da semana | 1 | 0 | |
 
@@ -23,12 +23,11 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Foto dos dois gloss (Straut deve retorno) e aprovação do vídeo de 27/11 | Guilherme (fotos) / Cliente (vídeo) | Beatriz só achou o gloss sem cor; falta ok do Guilherme para pedir foto à Dani |
-| 2026-11-27 | Fotos para o carrossel dos produtos: Dani não tem fotos profissionais do gloss nem do sérum e pergunta (14:15) se a straut tem dos 2 gloss | Guilherme (responder à Dani) | Aguardando resposta |
+| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel | Cliente (Dani) | Pedida, aguardando |
+| 2026-11-30 | Aprovação dos roteiros de dezembro (14 no painel) | Cliente (Dani) | Lembrete enviado, aguardando |
 | 2026-11-27 | Ajustes no conteúdo dos produtos: chamada e fotos para a Dani ver antes de publicar (calendário: 28/11) | Gestor / Manu / Guilherme | Prometido mostrar antes de publicar |
 | 2026-11-27 | Dani pede mudar o tema/comunicação do conteúdo dos produtos (calendário: 28/11) e quer ver as imagens antes | Guilherme | URGENTE: aguardando resposta |
 | 2026-11-26 | Produção de Natal 05/12 e conteúdo extra | Guilherme (responder à Dani) | Respondido em parte; falta decoração e participantes |
-| 2026-11-27 | Aprovação de 16 roteiros (fim de novembro e dezembro); o mais urgente é o de 27/11 | Cliente (Dani) | Aviso enviado, aguardando aprovação |
 | 2026-11-27 | Dani só conseguiu ver a legenda do conteúdo de 27/11 | Cliente (Dani); Guilherme respondeu | Aguardando ela confirmar se vê o roteiro |
 | 2026-11-27 | Recesso confirmado: 30/12 até 04/01. Falta a aprovação do post de aviso | Cliente (Dani) | Datas confirmadas; post sem resposta |
 
@@ -37,6 +36,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: respondido à Dani (12:20, ok do Guilherme) sobre o gloss (só imagem do sem cor), pedida foto dos outros produtos e lembrada a aprovação dos roteiros de dezembro · entregue. Vídeo de 27/11 consta publicado.
 - 2026-11-30 · Lari (visto às 12h): Beatriz (11:53, grupo operacional) só achou imagem do gloss sem cor; sugere pedir à Dani foto de celular do produto (boa luz, fundo neutro) para a criação trabalhar · relatado ao Guilherme com texto sugerido, nada enviado à Dani.
 - 2026-11-30 · Lari (visto às 11h): Guilherme pediu no grupo operacional (10:06) que a Beatriz confira se há foto dos dois gloss e escolha a foto do post de sábado que não saiu; depois a Lari responde à Dani · aguardando a Beatriz.
 - 2026-11-30 · Lari: boa semana não enviada (Dani aguarda retorno da straut sobre as fotos dos dois gloss) · avisado ao Guilherme.
