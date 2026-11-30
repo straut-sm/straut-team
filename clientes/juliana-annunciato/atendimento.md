@@ -24,7 +24,6 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-30 | Horário da produção de 03/12: ela perguntou se 14h, só a tarde, é suficiente | Guilherme (responder à Dra. Ju) | Aguardando resposta |
 | 2026-11-27 | Aprovação dos roteiros de dezembro (produção de 03/12 confirmada por ela em 27/11) | Cliente (Dra. Ju) | Aguardando aprovação |
 
 ## Preferências percebidas
