@@ -204,7 +204,8 @@ A lista e as marcações são só visuais: não mudam a data nem o status dos bl
 ### Aba Tendências
 Uma semana (segunda-feira) por vez, com `tendencia_do_mes`, `referencias` e `stories`. A seção
 "Para gravar" saiu: cada referência tem "Virar roteiro". Os bots leem tudo e criam ou editam
-**rascunhos**; liberar a semana para a cliente é só com o Guilherme, pelo painel.
+**rascunhos**; liberar a semana para a cliente é só com o Guilherme, pelo painel (página "Aprovar
+tendências", que junta as semanas pendentes de todas as clientes).
 
 | Rota | Corpo | Regras |
 |---|---|---|
