@@ -37,6 +37,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: respondido à Dani (17:21, ok do Guilherme): carrossel dos produtos hoje e vídeo com takes amanhã, capa para ela aprovar antes; legenda dela recebida (copiada em OpenBot/Shared/lari/legenda-dani-produtos-2026-11-30.md) · entregue.
 - 2026-11-30 · Lari (visto às 17h): Dani mandou mais arquivos dos produtos (16:27 e 16:33); perguntou a copy da capa e pediu troca se for a do print (16:41); Guilherme respondeu (16:45): fotos vão em carrossel sem título na capa, o print é o vídeo de amanhã e a capa irá para aprovação. Depois, dois áudios (16:56, 16:57): confirmar se são dois conteúdos; e avisar que montou legenda separando o gloss (autoria da WA Concept) do produto de cílios (não é deles), enviada às 17:00 · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (16:26, pedido do Guilherme): stories da semana enviados, 4 ideias e link · entregue. Antes do envio: fotos dos produtos no grupo (16:09), Dani perguntou se estavam boas (16:16) e Beatriz respondeu (16:18): a transparente está ótima, pediu a do vermelho com menos luz.
 - 2026-11-30 · Lari (visto às 15h): Dani (14:52) avisou que não está no studio e que faz e manda a foto dos produtos quando chegar · relatado ao Guilherme com resposta sugerida, nada enviado.
