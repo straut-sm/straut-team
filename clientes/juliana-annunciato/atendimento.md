@@ -32,6 +32,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: confirmado à Dra. Ju (10:07, ok do Guilherme) a produção de quinta, 03/12, às 14h, só à tarde · enviada.
 - 2026-11-30 · Lari (visto às 10h): Dra. Ju agradeceu o bom dia (09:13), perguntou se nos vemos quinta (03/12) e se às 14h, só a tarde, seria suficiente; horário a definir · relatado ao Guilherme, sem resposta enviada.
 - 2026-11-30 · Lari: mensagem de boa semana enviada às 09:02 (não conta nos limites) · enviada.
 - 2026-11-27 · Lari (visto em 30/11): Dra. Ju respondeu às 19:19 com um "combinado" ao aviso das 18:47: produção de 03/12 confirmada; sem menção à aprovação dos roteiros · relatado ao Guilherme.
