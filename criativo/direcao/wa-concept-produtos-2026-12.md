@@ -1,4 +1,4 @@
-# WA Concept · carrossel só de imagens dos produtos · direção (Manu)
+# WA Concept · imagens comerciais dos produtos · direção (Manu)
 
 2026-11-30 · pedido do Guilherme. Executa: **Designer**. Fotos reais dos produtos em
 `OpenBot/Shared/wa-produtos/originais/`:
@@ -51,7 +51,14 @@ gotas, macro de textura, fundo limpo.
    Prompt da textura: `macro swatch of clear shimmering lip gloss with fine pearl glitter on glass,
    backlit, glowing highlights, cream background, no product, no people`
 
-## Sérum Nutcilia (IMG_8728)
-Pendente. O produto é da Lanut, não é autoral da WA. A Dani pediu para separar o gloss (autoria da WA)
-do produto de cílios. Se o Guilherme liberar, ele fica num slide à parte, como produto revendido, sem a
-assinatura WA.
+## Sérum Nutcilia (IMG_8728), 3 imagens
+2026-11-30 · o Guilherme pediu só as imagens (sem montar carrossel), incluindo o sérum. Ele é da
+Lanut: o rótulo fica como está, e nenhuma imagem dele leva assinatura ou logo da WA.
+1. **Herói limpo:** frasco deitado na diagonal sobre um vidro com gotas, fundo Candle e uma folha
+   verde desfocada. Prompt do cenário: `sheet of glass with scattered water droplets over a warm cream
+   background, one blurred green leaf, soft diffused light, top-down, no product, no people, no text`
+2. **Ângulo em pé:** frasco em pé, tampa para cima, sobre um pedestal de travertino, com luz lateral
+   quente e sombra longa (mesmo cenário do gloss vermelho, para a série conversar).
+3. **Detalhe:** macro do frasco com a tampa ao lado e uma gota de sérum translúcida sobre a superfície
+   creme. Prompt da textura: `macro of a single clear serum droplet on a cream surface, soft highlights,
+   shallow depth of field, no product, no people`. Sem aplicador gerado.
