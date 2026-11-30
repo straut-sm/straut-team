@@ -1,9 +1,9 @@
-# WA Concept: atendimento
+| Sugestão: stories da semana | 1 | 0 | || Sugestão: reels viral | 1 | 0 | || Avisos | 3 | 0 | |# WA Concept: atendimento
 
 > Mantido pela Lari. Nunca grave conversas completas nem dados pessoais sensíveis.
 
 ## Contador da semana atual
-Semana de: 2026-11-23 (segunda-feira)
+Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: boa semana não enviada (Dani aguarda retorno da straut sobre as fotos dos dois gloss) · avisado ao Guilherme.
 - 2026-11-27 · Lari: respondido à Dani (16:41, ok do Guilherme): vou conferir foto dos dois gloss e retorno; perguntado se o vídeo de hoje (agenda de fim de ano) pode ser considerado aprovado · enviado, aguardando. Roteiro dos produtos (28/11) consta aprovado no painel; vídeo de hoje, aguardando aprovação.
 - 2026-11-27 · Lari (visto às 15h): Guilherme (14:03) disse à Dani que há bastante foto do gloss labial e pediu fotos dos outros produtos para um carrossel com todos; Dani (14:05) não tem fotos profissionais do gloss nem do sérum e perguntou (14:15) se a straut tem dos 2 gloss; ela reagiu com 👍 à mensagem das 13:09 · sem resposta até 15h; repassado ao Samuel, ao Gestor e à Manu.
 - 2026-11-27 · Lari: respondido à Dani (13:09, ok do Guilherme) sobre os áudios: rever a chamada dos produtos, conferir as fotos e mostrar antes de qualquer publicação · entregue. Compromisso em aberto.
@@ -54,3 +55,4 @@ Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
 ## Histórico de envios
 | Semana | Avisos | Sugestões |
 |---|---|---|
+| 2026-11-23 | 1 (27/11) | 0 |

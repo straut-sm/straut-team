@@ -1,9 +1,9 @@
-# Dr. José Erasmo: atendimento
+| Sugestão: stories da semana | 1 | 0 | || Sugestão: reels viral | 1 | 0 | || Avisos | 3 | 0 | |# Dr. José Erasmo: atendimento
 
 > Mantido pela Lari. Nunca grave conversas completas nem dados pessoais sensíveis.
 
 ## Contador da semana atual
-Semana de: _AAAA-MM-DD_ (segunda-feira)
+Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 | Data | Texto enviado |
 |---|---|
+| 2026-11-30 | Bom dia, Dr. José! Que a sua semana de trabalho comece muito bem. Um abraço da **straut** 😊 |
 
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
@@ -29,6 +30,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: mensagem de boa semana enviada às 09:02 (não conta nos limites) · entregue.
 - 2026-11-26 · Lari: apresentação enviada no grupo do WhatsApp (não conta nos limites) · entregue, sem resposta até o envio.
 
 ## Histórico de envios

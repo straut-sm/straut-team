@@ -1,9 +1,9 @@
-# Dra. Juliana Annunciato: atendimento
+| Sugestão: stories da semana | 1 | 0 | || Sugestão: reels viral | 1 | 0 | || Avisos | 3 | 0 | |# Dra. Juliana Annunciato: atendimento
 
 > Mantido pela Lari. Nunca grave conversas completas nem dados pessoais sensíveis.
 
 ## Contador da semana atual
-Semana de: 2026-11-23 (segunda-feira)
+Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 | Data | Texto enviado |
 |---|---|
+| 2026-11-30 | Oi, Dra. Ju, tudo bem? Passando para desejar um bom dia e uma excelente semana de trabalho ✨ |
 
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
@@ -30,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: mensagem de boa semana enviada às 09:02 (não conta nos limites) · enviada.
 - 2026-11-27 · Lari (visto em 30/11): Dra. Ju respondeu às 19:19 com um "combinado" ao aviso das 18:47: produção de 03/12 confirmada; sem menção à aprovação dos roteiros · relatado ao Guilherme.
 - 2026-11-27 · Lari: enviado às 18:47 (aprovado pelo Guilherme, via Samuel) aviso dos roteiros de dezembro com link e confirmação da produção de 03/12 · enviada, aguardando.
 - 2026-11-26 · Lari: apresentação enviada no grupo do WhatsApp (não conta nos limites) · entregue, sem resposta até o envio.
@@ -37,3 +39,4 @@ Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
 ## Histórico de envios
 | Semana | Avisos | Sugestões |
 |---|---|---|
+| 2026-11-23 | 1 (27/11) | 0 |
