@@ -23,7 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. QUANDO CHEGAR: salvar o arquivo em C:/Users/Guilherme/OpenBot/Shared/lari/ e mandar o caminho ao Samuel numa linha (post 6702c48d está sem data até lá) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09); Beatriz aprovou a transparente e pediu a do vermelho com menos luz (16:18), aguardando. Falta salvar o arquivo e passar o caminho ao Samuel |
+| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09); Beatriz aprovou a transparente e pediu a do vermelho com menos luz (16:18), aguardando. Falta salvar o arquivo e passar o caminho ao Samuel |
 | 2026-11-30 | Aprovação dos roteiros de dezembro (14 no painel) | Cliente (Dani) | Lembrete enviado, aguardando |
 | 2026-11-27 | Ajustes no conteúdo dos produtos: chamada e fotos para a Dani ver antes de publicar (calendário: 28/11) | Gestor / Manu / Guilherme | Prometido mostrar antes de publicar |
 | 2026-11-27 | Dani pede mudar o tema/comunicação do conteúdo dos produtos (calendário: 28/11) e quer ver as imagens antes | Guilherme | URGENTE: aguardando resposta |

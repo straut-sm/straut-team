@@ -9,7 +9,7 @@ Semana de: 2026-11-30 (segunda-feira)
 |---|---|---|---|
 | Avisos | 3 | 1 | 2026-11-30 |
 | Sugestão: reels viral | 1 | 0 | |
-| Sugestão: stories da semana | 1 | 0 | |
+| Sugestão: stories da semana | 1 | 1 | 2026-11-30 |
 
 A mensagem de boa semana (segunda, 9h) não conta no limite.
 Ao começar uma semana nova, mova a linha da semana anterior para o "Histórico de envios" e zere o contador.
@@ -24,13 +24,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta; stories de 30/11 pendentes |
+| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari: ideias de stories da semana (3, aba Tendências liberada) enviadas às 16:48 (pedido do Guilherme) com o link da página · enviada.
 - 2026-11-30 · Lari: respondido à Dra. Carol (16:36, ok do Guilherme), em duas mensagens: agradecimento + quando volta a atender; e se tem disponibilidade para gravar na semana que vem. CRM 117545 é de SP (confirmado pelo Guilherme). Aguardando.
 - 2026-11-30 · Lari (16:25): stories da semana não enviados: respostas dela (14:01 a 14:05) seguem sem retorno da straut · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari (visto às 15h): Dra. Carol (14:01 a 14:05) informou CRM 117545 sem UF; clínica fecha dia 19, mas ela estará em SP; sugere ver a gravação na segunda, 21, ou na semana anterior, e disse que vai verificar · relatado ao Guilherme com resposta sugerida, nada enviado.
