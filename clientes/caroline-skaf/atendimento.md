@@ -24,13 +24,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Perguntas antes dos roteiros (CRM com UF, dia de produção no consultório, recesso/férias) | Cliente | Enviadas às 9h, aguardando resposta. Depois: respostas ao Samuel; roteiros só após a confirmação dele |
+| 2026-11-27 | Perguntas antes dos roteiros (CRM com UF, dia de produção no consultório, recesso/férias) | Cliente | Respondida em parte em 30/11: CRM 117545 (falta a UF); clínica fecha dia 19 (provável dezembro; falta a volta); gravação possível em 21/12 ou na semana anterior, ainda sem confirmar. Aguardando retorno da straut (Guilherme). Depois: respostas ao Samuel; roteiros só após a confirmação dele |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (visto às 15h): Dra. Carol (14:01 a 14:05) informou CRM 117545 sem UF; clínica fecha dia 19, mas ela estará em SP; sugere ver a gravação na segunda, 21, ou na semana anterior, e disse que vai verificar · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:31 e a Dra. Carol respondendo às 14h · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari: lembrete (12:31, ok do Guilherme) das perguntas de 27/11 (CRM, dia de produção, recesso) · enviada, aguardando.
 - 2026-11-30 · Lari: mensagem de boa semana enviada às 09:01 (não conta nos limites) · enviada.

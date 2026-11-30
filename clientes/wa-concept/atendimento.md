@@ -23,7 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. QUANDO CHEGAR: salvar o arquivo em C:/Users/Guilherme/OpenBot/Shared/lari/ e mandar o caminho ao Samuel numa linha (post 6702c48d está sem data até lá) | Cliente (Dani) | Pedida, aguardando |
+| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. QUANDO CHEGAR: salvar o arquivo em C:/Users/Guilherme/OpenBot/Shared/lari/ e mandar o caminho ao Samuel numa linha (post 6702c48d está sem data até lá) | Cliente (Dani) | Dani disse em 30/11 (14:52) que não está no studio e manda quando chegar |
 | 2026-11-30 | Aprovação dos roteiros de dezembro (14 no painel) | Cliente (Dani) | Lembrete enviado, aguardando |
 | 2026-11-27 | Ajustes no conteúdo dos produtos: chamada e fotos para a Dani ver antes de publicar (calendário: 28/11) | Gestor / Manu / Guilherme | Prometido mostrar antes de publicar |
 | 2026-11-27 | Dani pede mudar o tema/comunicação do conteúdo dos produtos (calendário: 28/11) e quer ver as imagens antes | Guilherme | URGENTE: aguardando resposta |
@@ -36,6 +36,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (visto às 15h): Dani (14:52) avisou que não está no studio e que faz e manda a foto dos produtos quando chegar · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:20 (regra das 4 horas) e casos em aberto · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari (14h): avisado o Guilherme (uma única vez) que decoração/participantes de 05/12 e o post de aviso do recesso, perguntados em 26/11, seguem sem resposta há 2 dias úteis · nada enviado à Dani.
 - 2026-11-30 · Lari: respondido à Dani (12:20, ok do Guilherme) sobre o gloss (só imagem do sem cor), pedida foto dos outros produtos e lembrada a aprovação dos roteiros de dezembro · entregue. Vídeo de 27/11 consta publicado.
