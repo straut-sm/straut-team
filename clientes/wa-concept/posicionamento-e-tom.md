@@ -24,6 +24,11 @@
 - **Manifesto da marca:** é poético, mas fica como linguagem institucional. O feed segue direto.
 - **Fecho das legendas:** um CTA só, com no máximo dois parágrafos.
 - **Emojis:** não usar. **Travessão:** não usar. **Hashtags:** _a preencher_
+- **Referência principal de voz (Guilherme, 2026-11-30):** a legenda dos produtos escrita pela própria
+  Dani, em `textos-aprovados.md`. Primeira pessoa do plural da marca, abertura curta e afirmativa,
+  parágrafos curtos, vocabulário elegante e sensorial, benefício dito com delicadeza e fecho com a
+  assinatura "WA Concept harmonia em cada detalhe.". Quando a Dani mandar um texto dela, ele é publicado
+  exatamente como veio.
 
 ## Fatos informados pelo Guilherme (2026-11-26, via Samuel)
 Registro de fatos para a produção. O posicionamento não mudou. Fonte: `historico.md`, 2026-11-26.
