@@ -23,7 +23,8 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09); Beatriz aprovou a transparente e pediu a do vermelho com menos luz (16:18), aguardando. Falta salvar o arquivo e passar o caminho ao Samuel |
+| 2026-11-30 | Dani pergunta se são dois conteúdos (carrossel dos produtos e vídeo de takes); quer trocar a capa/copy do vídeo; mandou legenda para os produtos | Guilherme | Aguardando resposta (visto às 17h) |
+| 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09 a 16:33, também como arquivo). Guilherme pediu à Lari para não se ocupar das fotos |
 | 2026-11-30 | Aprovação dos roteiros de dezembro (14 no painel) | Cliente (Dani) | Lembrete enviado, aguardando |
 | 2026-11-27 | Ajustes no conteúdo dos produtos: chamada e fotos para a Dani ver antes de publicar (calendário: 28/11) | Gestor / Manu / Guilherme | Prometido mostrar antes de publicar |
 | 2026-11-27 | Dani pede mudar o tema/comunicação do conteúdo dos produtos (calendário: 28/11) e quer ver as imagens antes | Guilherme | URGENTE: aguardando resposta |
@@ -36,6 +37,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (visto às 17h): Dani mandou mais arquivos dos produtos (16:27 e 16:33); perguntou a copy da capa e pediu troca se for a do print (16:41); Guilherme respondeu (16:45): fotos vão em carrossel sem título na capa, o print é o vídeo de amanhã e a capa irá para aprovação. Depois, dois áudios (16:56, 16:57): confirmar se são dois conteúdos; e avisar que montou legenda separando o gloss (autoria da WA Concept) do produto de cílios (não é deles), enviada às 17:00 · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (16:26, pedido do Guilherme): stories da semana enviados, 4 ideias e link · entregue. Antes do envio: fotos dos produtos no grupo (16:09), Dani perguntou se estavam boas (16:16) e Beatriz respondeu (16:18): a transparente está ótima, pediu a do vermelho com menos luz.
 - 2026-11-30 · Lari (visto às 15h): Dani (14:52) avisou que não está no studio e que faz e manda a foto dos produtos quando chegar · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:20 (regra das 4 horas) e casos em aberto · pendente até o Guilherme pedir.
