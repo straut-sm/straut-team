@@ -28,7 +28,7 @@
   - cílios: extensão (fio a fio, clássico, volume brasileiro e volume russo, em preto ou marrom), lash lifting e remoção profissional;
   - sobrancelhas: design;
   - lábios: Hidragloss (microagulhamento com ácido hialurônico e vitaminas) e Luminous Lip;
-  - produtos próprios: fortalecedor de cílios e sobrancelhas, e gloss labial autoral.
+  - produtos: gloss labial autoral (produto próprio) e fortalecedor de cílios e sobrancelhas (selecionado pela WA, não é produto próprio).
 - **Objetivo:** a cliente não compra pela palavra "beleza". Compra para eliminar um problema: falta de tempo, rotina com etapas demais ou risco de uma experiência ruim. A beleza é o resultado.
 
 ## Público

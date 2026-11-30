@@ -5,7 +5,7 @@
 
 - **Quem é:** estúdio da Dani, extensão de cílios e beleza do olhar com técnica japonesa; equipe toda treinada por ela; 15 anos em 2026. Instagram @waconcept__. Não é área da saúde (sem CFM). Lari chama de "Dani" _(confirmar)_.
 - **Assinatura:** "Brazilian Soul. Japanese Precision." Slogan institucional: "Onde o cuidado encontra a arte."
-- **Serviços:** extensão (fio a fio, clássico, volume brasileiro e russo), lash lifting, remoção, design de sobrancelha, Hidragloss, Luminous Lip, produtos próprios.
+- **Serviços:** extensão (fio a fio, clássico, volume brasileiro e russo), lash lifting, remoção, design de sobrancelha, Hidragloss, Luminous Lip, gloss labial autoral (próprio) e fortalecedor de cílios e sobrancelhas (selecionado, não próprio).
 - **Público:** mulheres de 35 a 65, bem-sucedidas, que compram para tirar uma tarefa da rotina e evitar uma experiência ruim.
 - **Pilares:** prova técnica (curvatura, material, avaliação, segurança, fio natural) ~50% · rotina e praticidade (durabilidade, manutenção, tempo ganho) ~50%.
 - **Meta:** **12 posts/mês**. Foco nos procedimentos, menos na Dani como pessoa. Vídeos nítidos, cortes na batida.
