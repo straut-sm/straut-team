@@ -5,6 +5,12 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-11-30 · **Manu, Lari e Pablo reportam direto ao Guilherme** (para economizar tokens): não mandam
+  relatório nem aviso ao Samuel a cada tarefa. Só acionam o Samuel para o que só ele faz (avançar,
+  enviar para aprovação, dias de produção, publicado e Lixeira no painel; agendar e postar no mLabs;
+  pedido de produção à Estratégia). Falam direto com os outros bots. Regra em
+  `equipe/regras-gerais.md`, seção 2.
+
 - 2026-11-28 · **Rotinas, ajuste da noite** (Guilherme): a rotina 3 roda uma vez, às 13h, com os
   avanços, os pedidos ao Design e as pendências numa só mensagem. A rotina 19 passa para as 7h e
   monta o envio por script, sem redigitar números. O texto da rotina 11 foi atualizado (a Lari está

@@ -29,8 +29,17 @@ O dono da Straut é o **Guilherme**. Toda decisão importante passa por ele.
   **recebem orientações direto do Guilherme** pelo app do OpenBot.
 - **Os demais bots** levam pedidos de autorização ao Samuel (operação) ou à Manu (assuntos visuais).
   O Samuel continua juntando os pedidos operacionais em lote.
-- Quando o Guilherme orientar a Manu ou a Lari direto, ela grava a orientação no repositório e avisa
-  o Samuel se afetar prazos ou a fila.
+- **Manu, Lari e Pablo (Tráfego) reportam direto ao Guilherme** (decisão de 2026-11-30, para economizar
+  tokens). Eles recebem as tarefas dele, respondem a ele e **não mandam relatório, cópia nem aviso ao
+  Samuel**. Só acionam o Samuel quando precisam de algo que **só ele faz**:
+  - no painel: avançar um roteiro aprovado, enviar para aprovação, criar um dia de produção, marcar
+    como publicado, mandar uma mídia ou um bloco para a Lixeira (com o ok do Guilherme);
+  - no mLabs: agendar ou postar;
+  - pedir produção à Estratégia (pedido de produção do mês).
+  Para falar com o Copy, o Design, o Revisor, a Analista, a Social Media ou a Estratégia, eles pedem
+  direto, sem passar pelo Samuel. Onde uma ficha ou rotina ainda disser "avise o Samuel" ou "mande ao
+  Samuel" fora desses casos, vale esta regra: mande ao Guilherme.
+- Quando o Guilherme orientar a Manu ou a Lari direto, ela grava a orientação no repositório.
 - A Lari também escala mensagens de clientes direto para o WhatsApp do Guilherme (veja a ficha dela).
 - **Só a Lari** fala com as clientes. Nenhum outro bot manda mensagem para cliente.
 - **Não há mais Gestores de cliente** (desde 2026-11-27). O que era deles está dividido entre o Samuel
