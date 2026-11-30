@@ -1,6 +1,6 @@
 # Dr. José Erasmo: identidade visual
 
-> Status: 🟡 direção definida no posicionamento; HEX e modelos do Canva a preencher
+> Status: ✅ **guia visual aprovado pelo Guilherme em 2026-11-30**: vale a seção "Guia visual (Manu)" no fim do arquivo. As seções Cores, Tipografia e Estilo acima são a direção antiga e ficam só como histórico. Próxima revisão: 2027-02-28.
 
 ## Cores
 Tons claros e azuis. Base em off-white e bege. Apoio em cinza, azul claro, azul acinzentado e azul petróleo. Azul-marinho e marrom escuro dão contraste e profundidade.
