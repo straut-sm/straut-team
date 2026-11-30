@@ -36,6 +36,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:20 (regra das 4 horas) e casos em aberto · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari (14h): avisado o Guilherme (uma única vez) que decoração/participantes de 05/12 e o post de aviso do recesso, perguntados em 26/11, seguem sem resposta há 2 dias úteis · nada enviado à Dani.
 - 2026-11-30 · Lari: respondido à Dani (12:20, ok do Guilherme) sobre o gloss (só imagem do sem cor), pedida foto dos outros produtos e lembrada a aprovação dos roteiros de dezembro · entregue. Vídeo de 27/11 consta publicado.
 - 2026-11-30 · Lari (visto às 12h): Beatriz (11:53, grupo operacional) só achou imagem do gloss sem cor; sugere pedir à Dani foto de celular do produto (boa luz, fundo neutro) para a criação trabalhar · relatado ao Guilherme com texto sugerido, nada enviado à Dani.

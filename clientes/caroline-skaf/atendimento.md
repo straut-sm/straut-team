@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:31 e a Dra. Carol respondendo às 14h · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari: lembrete (12:31, ok do Guilherme) das perguntas de 27/11 (CRM, dia de produção, recesso) · enviada, aguardando.
 - 2026-11-30 · Lari: mensagem de boa semana enviada às 09:01 (não conta nos limites) · enviada.
 - 2026-11-27 · Lari: perguntas antes dos próximos roteiros (CRM, dia de produção, recesso), a pedido do Guilherme (não conta nos limites) · enviadas às 9h, entregues, aguardando resposta.

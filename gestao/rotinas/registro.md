@@ -8,6 +8,7 @@ Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
 ---
 
+- 2026-11-30 14:05 · Lari · R12 stories · semana 30/11 liberada para as 4; enviado só ao Dr. José (14:02); WA, Caroline e Juliana pendentes (conversa há menos de 4 horas).
 - 2026-11-30 13:00 · Samuel · R03 novidades · 1ª execução (desde 27/11): roteiro "Os produtos próprios" (WA, 30/11) avançado para foto e enviado à Manu; capas de 2 reels da Juliana (04/12 e 28/11) pedidas ao Design. 48 itens aguardando aprovação há mais de 48h (Juliana 31, WA 14, José 3), nenhum ajuste ou comentário novo.
 
 - 2026-11-30 07:00 · Social Media · R10 tendências · semana 30/11 gravada como rascunho (não liberada): José 3 virais + 4 stories, Juliana 3 + 4, WA 3 + 4, Caroline 2 + 4. mLabs sem posts de concorrentes; virais vieram do Instagram de pesquisa (só leitura). Samuel avisado.
