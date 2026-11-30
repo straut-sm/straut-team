@@ -62,3 +62,30 @@ Lanut: o rótulo fica como está, e nenhuma imagem dele leva assinatura ou logo 
 3. **Detalhe:** macro do frasco com a tampa ao lado e uma gota de sérum translúcida sobre a superfície
    creme. Prompt da textura: `macro of a single clear serum droplet on a cream surface, soft highlights,
    shallow depth of field, no product, no people`. Sem aplicador gerado.
+
+## 2026-11-30 · ajuste do Guilherme: falta profundidade, realismo, sombra e ângulo coerente
+A causa é o produto ter sido fotografado de cima (flat lay) e colado em cenários com outro ângulo,
+outra luz e outra escala. Regras para refazer:
+1. **A câmera do cenário é a câmera da foto do produto.** As fotos atuais são de cima, então os
+   cenários também são de cima (flat lay, 90°). Nada de "em pé" nem de 3/4 com essas fotos. O "em pé"
+   só volta com uma foto real do tubo de frente ou em 3/4.
+2. **Luz única:** escolha a direção da luz do cenário (por exemplo, janela à esquerda, alta, quente) e
+   corrija o produto para ela. Brilho especular na tampa prateada e na borda do vidro do lado da luz, e
+   lado oposto mais escuro.
+3. **Sombra em duas camadas:**
+   - sombra de contato: fina, escura (cerca de 70% de opacidade) e colada no ponto de apoio;
+   - sombra projetada: mais longa, suave (cerca de 25–35%), no sentido oposto à luz, com o desfoque
+     aumentando com a distância.
+   Num cenário com sombra de folhas, a mesma sombra passa por cima do produto.
+4. **Interação com o cenário:** gotas também sobre o tubo; reflexo do tubo no vidro ou no espelho;
+   leve afundamento no tecido bouclê; o produto corta pétalas e pérolas (uma na frente, outra atrás).
+5. **Escala real:** os objetos do cenário na proporção certa do tubo. Uma pérola ou uma gota tem mais
+   ou menos a largura da tampa, e as pétalas são menores que o tubo.
+6. **Profundidade:** desfoque leve (de campo raso) no que fica longe do ponto de foco e no cenário fora
+   do plano do produto. Grão leve e a mesma correção de cor no produto e no fundo.
+7. **Teste final:** reduzir a imagem para 25%. Se o produto "flutua" ou parece adesivo, a sombra ou a
+   luz ainda estão erradas.
+
+**Melhor solução:** fotografar os 3 produtos de verdade, com o celular na altura do produto, de frente
+e em 3/4, em pé sobre uma mesa clara perto da janela e sem flash (de 4 a 6 fotos de cada). Com essas
+fotos, o Designer refaz o "em pé" com perspectiva real.
