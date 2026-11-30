@@ -1,4 +1,4 @@
-| Sugestão: stories da semana | 1 | 0 | || Sugestão: reels viral | 1 | 0 | || Avisos | 3 | 0 | |# WA Concept: atendimento
+# WA Concept: atendimento
 
 > Mantido pela Lari. Nunca grave conversas completas nem dados pessoais sensíveis.
 
@@ -7,7 +7,7 @@ Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
-| Avisos | 3 | 1 | 27/11 |
+| Avisos | 3 | 0 | |
 | Sugestão: reels viral | 1 | 0 | |
 | Sugestão: stories da semana | 1 | 0 | |
 

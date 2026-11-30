@@ -1,4 +1,4 @@
-| Sugestão: stories da semana | 1 | 0 | || Sugestão: reels viral | 1 | 0 | || Avisos | 3 | 0 | |# Dr. José Erasmo: atendimento
+# Dr. José Erasmo: atendimento
 
 > Mantido pela Lari. Nunca grave conversas completas nem dados pessoais sensíveis.
 
