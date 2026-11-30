@@ -37,7 +37,7 @@ Tons claros e azuis. Base em off-white e bege. Apoio em cinza, azul claro, azul 
 - **Identificação obrigatória nas artes:** _a preencher_ (nome, CRM e RQE?).
 - **O que evitar:** elementos infantis que enfraqueçam a seriedade, antes e depois, imagens de cirurgia explícitas.
 
-## Guia visual (Manu) · proposta de 2026-11-30, aguardando o ok do Guilherme
+## Guia visual (Manu) · aprovado pelo Guilherme em 2026-11-30
 Base: os 3 últimos carrosséis publicados no Instagram, todos em **1080 × 1440 (3:4)**:
 [Graus de tumor cerebral, 04/11](https://www.instagram.com/p/DfVemTqmPOj/),
 [A cabeça assimétrica do seu bebê, 10/10](https://www.instagram.com/p/DeVAaW-Ecod/) e
