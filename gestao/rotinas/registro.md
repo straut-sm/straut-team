@@ -5,3 +5,5 @@ Formato: `AAAA-MM-DD HH:MM · Bot · Rotina · resultado em uma linha`. A entrad
 Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
 ---
+
+2026-11-30 07:03 · Analista · R19 · parcial: reels de 45 dias gravados e conferidos (WA 11, Dr. José 13); posts de feed e seguidores NÃO atualizados (retorno do mLabs não pôde ser salvo em arquivo).
