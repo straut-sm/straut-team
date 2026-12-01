@@ -157,3 +157,9 @@ marca), `IMG_8749.png` (perolado), `IMG_8747.png` (forma do vermelho). Rótulo e
 Resultado (2026-12-01): `espelho-ceu/wa-gloss-espelho-ceu-v4.png` é a melhor versão; composição e cor boas, rótulo ainda
 com três letras fracas (B de LABIAL, o "o" de Gloss e o T de CONCEPT no vermelho). Aprendizado: a geração erra o texto dos
 rótulos; aplicar o rótulo em editor, em resolução maior que 1080, e conferir com zoom.
+
+## 2026-12-01 (noite) · imagem rústica dos gloss e do fortalecedor (aprovada pelo Guilherme)
+Dani recusou o fundo de céu e pediu fundo rústico. Prompt em `OpenBot/Shared/wa-produtos/rustico/prompt.txt`. Disposição: natural,
+em ângulos diferentes, sem alinhar nem bagunçar (referência de luz e disposição: IMG_8823). Rótulos aplicados depois a partir
+das fotos reais. A foto `03F818EA` serve só para a forma: o vermelho está rosa neon e com texto errado ("Glass Latual"), e o
+sérum diz "Oligopeptídeos" (o real diz "Copper Peptídeo").
