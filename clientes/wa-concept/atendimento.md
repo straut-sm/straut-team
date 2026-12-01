@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (16:31, texto do Guilherme): explicado à Dani que o post de hoje fica como foto com destaque para o gloss labial (autoral), em vez do carrossel com todos os produtos · entregue.
 - 2026-12-01 · Lari (16:24, liberado pelo Guilherme via Samuel): enviado à Dani o post dos produtos de hoje (bloco 6702c48d, agora foto, legenda dela) para aprovar, com o link da página · entregue, aguardando o ok. Quando ela responder, avisar o Samuel com as palavras dela (agenda só com ok do Guilherme).
 - 2026-12-01 · Guilherme informou que mudou o post de hoje (produtos, bloco 6702c48d) para carrossel · nada enviado à Dani.
 - 2026-12-01 · Lari (visto às 13h): Dani (12:05) disse que fica aguardando os conteúdos · relatado ao Guilherme com resposta sugerida, nada enviado à Dani.
