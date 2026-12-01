@@ -133,3 +133,11 @@ a tampa quadrada prateada e o frasco têm de sair idênticos ao real (`GLOSS LAB
 - **Respiro:** todo slide tem uma área limpa onde caibam 3 frases curtas.
 - **Entrega:** `limpo/slide-01..05.png` (sem texto) e `texto/slide-02..04.png` (uma frase por slide, Sofia Pro, Ebony em
   fundo claro e Candle em fundo escuro, sem logo extra). As frases chegam depois.
+
+## 2026-12-01 · mudança de rota (Guilherme)
+Ele gera as imagens com 5 prompts da Manu; o Designer parou. Ordem: 1 capa sem texto (perolado em bolsa de couro caramelo) ·
+2 perolado visto de cima com pinceladas · 3 perolado e vermelho no bolso do jeans · 4 vermelho em pelúcia caramelo ·
+5 fortalecedor em fundo claro. Sem mãos nem pessoas nos prompts. Frases dos slides 2 a 4:
+`Shared/wa-concept/carrossel-6702c48d-gloss.md`. Prompts ainda não testados.
+Conferir contra a foto real: o packshot de IA do sérum (IMG_8748) escreve "Oligopeptídeos" (o real diz "Copper Peptídeo");
+o do vermelho (IMG_8747) está mais rosa que o produto.
