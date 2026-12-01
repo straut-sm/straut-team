@@ -4,10 +4,11 @@ Uma linha por execução que **agiu** (as execuções "checado, nada a fazer" n�
 Formato: `AAAA-MM-DD HH:MM · Bot · Rotina · resultado em uma linha`. A entrada mais nova fica no topo.
 Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
-**Último `ate` das novidades (Samuel, R03):** `2026-11-30T16:01:03.916Z`
+**Último `ate` das novidades (Samuel, R03):** `2026-12-01T16:00:26.876Z`
 
 ---
 
+- 2026-12-01 13:00 · Samuel · R03 novidades · nada novo das clientes; roteiro aprovado "O celular e o seu pescoço" (Dr. José, 18/01, f1bda2d7) avançado para reels e direção pedida à Manu; nenhuma capa a pedir (os 16 reels sem capa já estão publicados); 48 itens aguardando aprovação há mais de 48h.
 - 2026-12-01 09:06 · Samuel · R04 · passo 1 de janeiro recebido (planos em clientes/<slug>/calendario/2027-01.md): Caroline 16, Juliana 3, Straut 10, WA 12; 12 perguntas levadas ao Guilherme numa só mensagem; produção parada até as respostas.
 - 2026-12-01 09:00 · Analista · R08 relatório mensal · novembro gravado em clientes/<slug>/relatorios/2026-11.md: WA Concept e Dr. José com dados; Straut só seguidores (178); Dra. Juliana e Dra. Caroline sem dados (Instagram não conectado no mLabs).
 - 2026-12-01 09:00 · Samuel · R04 pedido de produção · janeiro/2027 pedido à Estratégia (gestao/rotinas/pedido-producao-2027-01.md): Caroline 16, Juliana 3, Straut 10, WA 12; Dr. José já tem 16 de 16. Pauta de janeiro não existia; aguarda plano e perguntas.
