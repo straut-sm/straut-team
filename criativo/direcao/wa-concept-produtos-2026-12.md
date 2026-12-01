@@ -110,3 +110,26 @@ O Guilherme gerou 3 packshots com IA, a partir das fotos reais, e aprovou a qual
 4. **Cor fiel:** o gloss vermelho é framboesa (compare com a IMG_8730). Se sair rosa-chiclete demais,
    corrija o tom.
 5. Continua valendo: sem pessoa nem mão gerada, sem texto na imagem, sem logo da WA no sérum.
+
+## 2026-12-01 (tarde) · carrossel do gloss (pedido do Guilherme; vale sobre as seções acima)
+
+Base em `OpenBot/Shared/wa-produtos/carrossel-2026-12/base/`: `moodboard.jpg` e 3 fotos reais (Tezza-0464, 3649, 8576).
+Saída na pasta `carrossel-2026-12/`: 5 slides 1080×1350, carrossel simples, produto = **gloss labial perolado**.
+
+**Mãos, lábios e pele: só das fotos reais.** Nada de pessoa ou mão gerada, nem retoque generativo nelas (só corte, cor e
+limpeza leve). O moodboard entra no enquadramento, na luz e no tom sobre tom. IA só nos slides sem pessoa, e o rótulo,
+a tampa quadrada prateada e o frasco têm de sair idênticos ao real (`GLOSS LABIAL / waCONCEPT / BY DANI SHIMIZU`).
+
+| Slide | Imagem | Corte e respiro |
+|---|---|---|
+| 1 capa | Real, Tezza-0464 (mão com o frasco) | corte do topo (y 0 a 1350 do original): área creme livre em cima. Sem título na capa. |
+| 2 | Real, Tezza-3649 (aplicador saindo do frasco) | rótulo inteiro; texto na área desfocada do alto, à direita ou onde houver contraste. |
+| 3 | Real, Tezza-8576 (aplicação nos lábios) | lábios no terço de cima/meio; texto sobre o cabelo escuro embaixo, em Candle. |
+| 4 | IA, sem pessoa: visto de cima, frasco deitado, tampa com aplicador ao lado e 3 ou 4 pinceladas de gloss transparente perolado sobre superfície Candle | referência "swatch" do moodboard; luz lateral, sombra real; terço de cima vazio. |
+| 5 | IA, sem pessoa: frasco em pé, em 3/4, saindo de uma bolsa de couro caramelo (tom Tatame/Ebony) ou apoiado em pelúcia caramelo, fundo escuro quente | referências "bolsa" e "casaco" do moodboard; metade de cima limpa. |
+
+- **Cara de estúdio:** luz suave direcional, sombra de contato, reflexo coerente no frasco, textura real, sem brilho plástico.
+- **Cores:** Candle #f5eee3, Vanilla #eee4c9, Tatame #d1b67f, Ebony #493624. Mesmo tratamento quente nos 5.
+- **Respiro:** todo slide tem uma área limpa onde caibam 3 frases curtas.
+- **Entrega:** `limpo/slide-01..05.png` (sem texto) e `texto/slide-02..04.png` (uma frase por slide, Sofia Pro, Ebony em
+  fundo claro e Candle em fundo escuro, sem logo extra). As frases chegam depois.
