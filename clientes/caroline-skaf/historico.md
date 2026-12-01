@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Estratégia: plano e pauta de janeiro/2027 (calendario/2027-01.md); produção parada até as respostas do Passo 1.
 - 2026-11-26 · Gestor (aviso da Lari com a decisão do Guilherme): primeiro vão só as perguntas à Dra. Carol (CRM com UF, dia de produção, recesso), porque os roteiros podem mudar com as respostas. Roteiros ficam em em_producao até a confirmação do Samuel; a rotina de 27/11 às 8h40 que os liberaria está pausada. O post de 27/11 depende dessa nova ordem.
 
 - 2026-11-26 · Gestor: 16 roteiros de dezembro no painel (em_producao), calendário em calendario/2026-12.md. Nos 3 roteiros pendentes de novembro, "Dra. Caroline" virou "Dra. Carol" nas notas de produção.

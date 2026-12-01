@@ -9,7 +9,7 @@
 | Slug no painel | `caroline-skaf` |
 | Especialidade / nicho | Dermatologia (começou como radiologista e depois se especializou): ultrassom dermatológico e complicações de injetáveis |
 | Área da saúde? | Sim (médica, segue as regras do CFM) |
-| Registro profissional (CRM / RQE ou outro) | RQE 20106, de Dermatologia (Guilherme, 2026-11-26) · CRM e UF _a preencher_ (a Lari pergunta em 27/11). Não escrever CRM nas peças até lá |
+| Registro profissional (CRM / RQE ou outro) | RQE 20106, de Dermatologia (Guilherme, 2026-11-26) · CRM-SP 117545 (confirmado pelo Guilherme em 2026-11-30) |
 | Cidade / região de atendimento | _a preencher_ |
 | Instagram | [@carolineskaf](https://www.instagram.com/carolineskaf/) |
 | Posts por mês (contrato) | 16 |

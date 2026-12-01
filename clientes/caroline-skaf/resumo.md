@@ -3,7 +3,7 @@
 > Mantido pela Estratégia (a seção "Quem cuida", pelo Samuel). Detalhes em `perfil.md` e
 > `posicionamento-e-tom.md`; abra só se a tarefa pedir.
 
-- **Quem é:** dermatologista (começou na radiologia), referência em complicações de injetáveis com ultrassom dermatológico. Instagram @carolineskaf. RQE 20106; CRM e UF _a preencher_ (não escrever CRM nas peças até chegar). Nos posts, quando citar o nome: "Dra. Carol".
+- **Quem é:** dermatologista (começou na radiologia), referência em complicações de injetáveis com ultrassom dermatológico. Instagram @carolineskaf. CRM-SP 117545, RQE 20106. Nos posts, quando citar o nome: "Dra. Carol".
 - **Posicionamento:** "Segurança não é sorte." Diagnóstico por imagem antes de qualquer conduta; o vilão é a cultura do antes e depois perfeito.
 - **Público:** mulheres de 40 a 55 (principal) e 25 a 34 (prevenção); já fizeram procedimentos, desconfiadas, querem ser ouvidas.
 - **Pilares:** procedimentos que já faz, com critério 50% · complicações e diagnóstico por imagem 25% · prevenção 19% · data comemorativa 6%.

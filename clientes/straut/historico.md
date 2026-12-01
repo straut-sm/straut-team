@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Estratégia: plano e pauta de janeiro/2027 (calendario/2027-01.md); produção parada até as respostas do Passo 1.
 - 2026-12-01 · Revisor: artes 4x5 de 01, 03, 07, 16 e 22/12 liberadas para troca no painel (mesmo texto e fotos).
 
 - 2026-12-01 · Guilherme (via Samuel): carrossel de 30/12 agendado no mLabs às 14h com o ok dele (confirmou que a mulher no visor do slide 4 não é paciente). Pediu que o painel receba as artes 4:5 de 01, 03, 07, 16 e 22/12; pedido ao Design. Dezembro: 9 de 10 agendados; falta o Reels de 14/12.
