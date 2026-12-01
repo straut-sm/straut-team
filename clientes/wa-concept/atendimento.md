@@ -38,6 +38,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari: reels virais pendentes. Como é o primeiro envio, mandar junto a explicação (pedido do Guilherme): ideias em alta no Instagram para replicar no perfil; se gostar, ela grava para a straut editar ou o roteiro entra na próxima produção.
 - 2026-12-01 · Lari (R13, 10h): reels virais da semana (liberada) não enviados: mensagem à Dani às 09:05 (regra das 4 horas) e casos em aberto · pendente até o Guilherme pedir.
 - 2026-12-01 · Lari (09:05, texto e horário aprovados pelo Guilherme): avisada a Dani do adiamento (carrossel dos produtos em 01/12, vídeo em 02/12, com aprovação dela antes de cada publicação) · entregue, aguardando.
 - 2026-11-30 · Lari: carrossel não saiu (edição não terminou); conteúdos adiados para terça 01/12 e quarta 02/12, com aprovação dela antes. Aviso à Dani agendado para 01/12 09:05 (ok do Guilherme).

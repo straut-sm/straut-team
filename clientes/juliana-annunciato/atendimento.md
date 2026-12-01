@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (10:12, pedido do Guilherme, texto editado por ele): explicado como funcionam os reels virais (ideias em alta para replicar; ela/ele grava para a straut editar ou o roteiro entra na próxima produção) · entregue.
 - 2026-12-01 · Lari (R13, 10:02): reels virais da semana enviados (3, aba Tendências liberada) com o link da página · entregue, sem reação até o envio.
 - 2026-11-30 · Lari (16:27, pedido do Guilherme): stories da semana enviados, 4 ideias e link · entregue, sem reação até o envio.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:31 (regra das 4 horas) · pendente até o Guilherme pedir.
