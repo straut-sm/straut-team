@@ -38,6 +38,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (09:05, texto e horário aprovados pelo Guilherme): avisada a Dani do adiamento (carrossel dos produtos em 01/12, vídeo em 02/12, com aprovação dela antes de cada publicação) · entregue, aguardando.
 - 2026-11-30 · Lari: carrossel não saiu (edição não terminou); conteúdos adiados para terça 01/12 e quarta 02/12, com aprovação dela antes. Aviso à Dani agendado para 01/12 09:05 (ok do Guilherme).
 - 2026-11-30 · Lari (visto após as 18h): Dani (17:42) pediu para ver os 2 conteúdos antes de postar · relatado ao Guilherme com resposta sugerida e pedido ao Samuel para segurar o carrossel; nada enviado à Dani.
 - 2026-11-30 · Lari: respondido à Dani (17:21, ok do Guilherme): carrossel dos produtos hoje e vídeo com takes amanhã, capa para ela aprovar antes; legenda dela recebida (copiada em OpenBot/Shared/lari/legenda-dani-produtos-2026-11-30.md) · entregue.
