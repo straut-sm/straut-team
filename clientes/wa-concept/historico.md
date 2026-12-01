@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Guilherme (via Samuel): o post de 01/12 dos produtos (6702c48d) voltou de carrossel para foto (1080x1350, legenda da Dani) e está no painel aguardando aprovação; a Lari foi liberada a enviar para a Dani aprovar.
 - 2026-12-01 · Revisor: textos do carrossel do gloss (6702c48d, slides 2 a 4 e legenda) aprovados sem ajustes. Publicar só com o ok da Dani; falta checagem das artes finais.
 
 - 2026-12-01 · Estratégia: plano e pauta de janeiro/2027 (calendario/2027-01.md); produção parada até as respostas do Passo 1.
