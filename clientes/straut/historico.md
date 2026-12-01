@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Samuel: artes de 03, 07, 16 e 22/12 trocadas no mLabs pelas versões 1080x1350 aprovadas pela Manu (mesmas datas e legendas). Carrossel de 30/12 aprovado no visual pela Manu; aguarda o Guilherme (slide 4) e não está no painel nem agendado. Confirmar com ele que as mãos da capa de 16/12 não são de paciente.
 - 2026-12-01 · Samuel: a publicação agendada da Meta só aceita imagens de 4:5 a 1.91:1; artes da Straut devem sair em 1080x1350 (não 1080x1440). Carrossel de 01/12 trocado no mLabs pela versão 4:5 aprovada pela Manu, com autorização do Guilherme para os ajustes desses posts; 03, 07, 16 e 22/12 pendentes.
 - 2026-12-01 · Guilherme (via Samuel): aprovou os 3 conteúdos finais de dezembro. Foto de 26/12 agendada no mLabs (17h30) com o ok dele, sem texto na imagem, em corte 4:5. Reels de 14/12 com ele (editar e subir); carrossel de 30/12 com o Design.
 - 2026-12-01 · Revisor: roteiros de 14, 26 e 30/12 revisados (trocas em Shared/straut/roteiros-2026-12-revisao.md). Aprendizado: não dizer "cada post" teve dia de produção; no fim de dezembro, evitar CTA "começar 2027 com isso pronto" (soa como prazo de entrega).
