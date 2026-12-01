@@ -163,3 +163,6 @@ Dani recusou o fundo de céu e pediu fundo rústico. Prompt em `OpenBot/Shared/w
 em ângulos diferentes, sem alinhar nem bagunçar (referência de luz e disposição: IMG_8823). Rótulos aplicados depois a partir
 das fotos reais. A foto `03F818EA` serve só para a forma: o vermelho está rosa neon e com texto errado ("Glass Latual"), e o
 sérum diz "Oligopeptídeos" (o real diz "Copper Peptídeo").
+Resultado (2026-12-01): `wa-produtos/rustico/wa-rustico-4x5-v2.png` aprovada pela Manu (2ª rodada). Rótulos conferidos em zoom; texto
+miúdo de ingredientes do fortalecedor não é legível no tamanho do feed. Falta: ver da Dani antes de publicar. v1 e rodadas
+anteriores (espelho com céu) descartadas.
