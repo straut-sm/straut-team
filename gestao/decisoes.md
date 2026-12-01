@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-12-01 · **Conteúdos extras** (Guilherme): até 2 por cliente por mês, acima da meta; mais que isso, reorganizar a ordem de publicações.
 - 2026-12-01 · **Demandas de arte passam pela Manu** (Guilherme): o Samuel não pede arte direto ao Design. A Manu define os prompts e a direção e analisa a qualidade criativa antes de a arte chegar ao Guilherme.
 - 2026-12-01 · **Autorização de imagem no perfil da Straut** (Guilherme): todas as clientes autorizam, no contrato, aparecer no perfil da Straut. Não perguntar de novo. Vale para as clientes; sobre pacientes delas nada foi dito, e a regra do CFM continua.
 - 2026-11-30 · **Resumo diário e conversa nova** (Guilherme): Designer (23h), Manu (23h10), Revisor
