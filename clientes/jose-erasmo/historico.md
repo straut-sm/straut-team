@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Guilherme (via Samuel): datas de dezembro a fevereiro reorganizadas no painel com 5 posts de novembro não publicados. Dez 16, jan 16, fev 15 (excedente de jan antes das reservas); fim de ano e férias mantidos (03, 07, 21, 24 e 30/12); sem domingos. "Dor na lombar" ficou fora: foi publicado em duplicidade e apagado do Instagram; o Guilherme vai apagar o bloco do painel.
 - 2026-11-26 · Claude (Straut Brain · Clientes): ficha migrada do Straut Brain (perfil, posicionamento, identidade, desempenho e este histórico).
 - 2026-11-20 · Guilherme: dia de produção (gravação). Decidiu revisar os roteiros e só depois reorganizar as datas no painel. Nenhum roteiro gravado fica com data anterior à gravação.
 - 2026-11-17 · Guilherme: o tipo de conteúdo fica no campo `planned_format` e nos filtros do painel, nunca como prefixo (C)/(R) no título.
