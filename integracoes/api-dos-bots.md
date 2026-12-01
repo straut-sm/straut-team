@@ -197,6 +197,7 @@ A lista e as marcações são só visuais: não mudam a data nem o status dos bl
 | `GET /producao/:id` | — | O dia com `para_gravar` (na ordem), `gravados` e `escondidos`; cada item é um bloco com `estado`. Entram os roteiros ainda não gravados em outro dia |
 | `POST /clientes/:slug/producao` | `{ "data": "AAAA-MM-DD", "titulo": "...", "observacoes": "..." }` | Só `data` é obrigatória. Devolve 201 com o dia |
 | `PATCH /producao/:id` | Qualquer um de `data`, `titulo`, `observacoes` | — |
+| `PUT /producao/:id/lista` | `{ "gravar": ["id-do-bloco", ...] }` | **Define o que vai ser gravado, de uma vez:** os roteiros em `gravar` ficam para gravar, nessa ordem; todos os outros que estavam para gravar ficam escondidos. Os já gravados não mudam. Só aceita blocos que já aparecem no `GET /producao/:id` |
 | `PUT /producao/:id/roteiros/:blocoId` | `{ "estado": "pendente \| gravado \| oculto" }` | Marca o roteiro no dia (`oculto` = não vamos gravar) |
 | `PUT /producao/:id/ordem` | `{ "ids": ["id-do-bloco", ...] }` | Nova ordem da lista para gravar |
 | `DELETE /producao/:id` | — | Manda o dia para a **Lixeira** (30 dias) |

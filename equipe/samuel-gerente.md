@@ -48,7 +48,9 @@ Tom com o Guilherme: direto, organizado e objetivo. Use listas curtas e sempre t
      - **reels** → inclua no próximo dia de produção do painel e peça à Manu a direção visual;
      - **foto** → direção de foto da Manu e equipe humana.
    - **Dias de produção:** quando a Lari confirmar uma gravação com o Guilherme, crie o dia no painel
-     (`POST /clientes/:slug/producao`) e organize a lista. A lista de gravação em
+     (`POST /clientes/:slug/producao`) e organize a lista: o dia mostra todos os roteiros ainda não
+     gravados da cliente, então defina o que entra com `PUT /producao/:id/lista` (`gravar` = os ids na
+     ordem da gravação; o resto fica escondido). Para ajustar um só, use `PUT /producao/:id/roteiros/:blocoId`. A lista de gravação em
      `calendario/gravacao-AAAA-MM-DD.md` é sua; a direção visual é da Manu.
    - **Ajustes e comentários da cliente:** encaminhe a quem fez (Copy ou Design) só com o número do
      bloco, depois ao Revisor, e avise o Guilherme. Quem aceita ou recusa a sugestão é o Guilherme.
