@@ -25,13 +25,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
 | 2026-11-27 | Aprovação dos roteiros de dezembro (produção de 03/12 confirmada por ela em 27/11) | Cliente (Dra. Ju) | Aguardando aprovação (lembrado em 01/12) |
-| 2026-12-01 | Ideias dela: protetor solar no Dezembro Laranja; filmar pacientes colocando o pedido na caixinha; reels 2 para falar de cabelo, gravar quinta (03/12) | Guilherme (responder) | Aguardando resposta da straut |
+| 2026-12-01 | Ideias dela: protetor solar no Dezembro Laranja; filmar pacientes colocando o pedido na caixinha; reels 2 para falar de cabelo, gravar quinta (03/12) | Guilherme (alinhar e retornar) | Respondido em 01/12 que vamos alinhar com a equipe para quinta; retorno prometido, pendente |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (13:51, ok do Guilherme): respondido que as ideias dela foram anotadas e que vamos alinhar com a equipe para quinta e retornar · entregue.
 - 2026-12-01 · Lari (13:36, pedido do Guilherme): avisado que há conteúdo de Dezembro Laranja nos roteiros e pedida, de leve, a aprovação, com o link · entregue.
 - 2026-12-01 · Lari (13:31 a 13:34): Dra. Ju sugeriu protetor solar no Dezembro Laranja, quer filmar as pacientes colocando o pedido na caixinha e gostou do reels 2 para falar de cabelo, para gravar quinta · relatado ao Guilherme; sem resposta a esses pontos.
 - 2026-12-01 · Lari (12h): avisado o Guilherme (uma única vez) que os roteiros de dezembro, pedidos em 27/11 e lembrados em 30/11, seguem sem aprovação (2 dias úteis completam hoje à noite; produção em 03/12) · nada enviado à cliente.
