@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-11-30 · Guilherme (via Lari e Samuel): o carrossel dos produtos não saiu em 30/11 porque a edição não terminou. Novas datas no painel: carrossel dos produtos (6702c48d) em 01/12 e vídeo com takes (4afefb52) em 02/12. A Dani vê cada um antes da publicação: nada é agendado no mLabs sem o ok dela.
 - 2026-11-30 · Revisor: legenda dos produtos (6702c48d). A Dani informou (via Lari) que o gloss é de autoria da WA e o fortalecedor é selecionado, não próprio: não escrever "produtos próprios" para os dois. Efeitos como hidratação profunda, viço e aparência rejuvenescida só com ficha técnica ou teste do gloss.
 - 2026-11-30 · Guilherme (via Samuel): o post dos produtos (bloco 6702c48d, foto) não sai em 30/11. Não há foto dos produtos no Drive e a Lari pediu uma foto de celular à Dani. A nova data só será marcada quando a foto chegar; a Dani vê a foto e o texto antes da publicação.
 - 2026-11-27 · Gestor WA Concept: com autorização do Guilherme, novo texto no post dos produtos (28/11): chamada "A assinatura WA Concept, também em casa.", legenda nova com CTA do link da bio (padrão da WA) e 4 opções de foto. Bloco segue como aprovado, mas a Dani aprovou antes de pedir a mudança e ainda não viu a versão nova. "Fórmula pensada e pesquisada" não usada sem confirmação dela. Fotos a conferir.
