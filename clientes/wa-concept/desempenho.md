@@ -112,3 +112,7 @@ Veja a pasta `relatorios/`.
 - 2026-11-26 · Analista: sem dados para dezembro. O mLabs abre na tela de login no navegador do Analista e não há login salvo para ele. Conexão de @waconcept__ no mLabs não confirmada.
 - 2026-11-26 · Analista: quando houver acesso ao mLabs, comparar alcance, salvamentos, compartilhamentos e visitas ao perfil por dia, horário e formato, contra a hipótese em `estrategia/dias-e-formatos.md` (não alterar esse arquivo). Gravar aqui e enviar à Estratégia, com fonte e período.
 - 2026-11-27 · Analista: pendências acima atendidas em parte pelas métricas do painel (ver o topo deste arquivo). Continuam sem dado: horário dos posts e visitas ao perfil.
+
+## Relatório de novembro/2026 (relatorios/2026-11.md, mLabs e painel, 01 a 30/11)
+- 11 posts; alcance 4.074 (out: 5.286); visualizações de reels 4.109 (out: 3.220); salvamentos 18; compartilhamentos 30.
+- Formatos: reels com média de 413 de alcance; carrosséis, 255.

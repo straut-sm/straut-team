@@ -119,3 +119,6 @@ Prevenção e utilidade (pilar de ~15%): nenhum post identificado no período.
 
 ## Relatórios
 Veja a pasta `relatorios/`. O Instagram está conectado no mLabs.
+
+## Relatório de novembro/2026 (relatorios/2026-11.md, mLabs e painel, 01 a 30/11)
+- 9 posts (8 reels, 1 carrossel); alcance 3.888 (out: 7.092); visualizações de reels 4.883 (out: 6.376); salvamentos 6; compartilhamentos 16.

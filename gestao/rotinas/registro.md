@@ -8,6 +8,7 @@ Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
 ---
 
+- 2026-12-01 09:00 · Analista · R08 relatório mensal · novembro gravado em clientes/<slug>/relatorios/2026-11.md: WA Concept e Dr. José com dados; Straut só seguidores (178); Dra. Juliana e Dra. Caroline sem dados (Instagram não conectado no mLabs).
 - 2026-12-01 09:00 · Samuel · R04 pedido de produção · janeiro/2027 pedido à Estratégia (gestao/rotinas/pedido-producao-2027-01.md): Caroline 16, Juliana 3, Straut 10, WA 12; Dr. José já tem 16 de 16. Pauta de janeiro não existia; aguarda plano e perguntas.
 - 2026-12-01 07:03 · Analista · R19 · sincronizados 3 perfis (WA Concept: 17 posts, 44 dias de seguidores até 29/11=26.745; Dr. José: 15 posts, 20 dias até 29/11=1.256; Straut: 0 posts, 1 dia até 29/11=178), 0 divergências no GET; arquivo para WA feed/reels e José reels, transcrição conferida para José feed e seguidores de todos; top 3 do mês vazio (01/12); Dra. Juliana e Dra. Caroline puladas (sem Instagram no mLabs).
 - 2026-11-30 14:05 · Lari · R12 stories · semana 30/11 liberada para as 4; enviado só ao Dr. José (14:02); WA, Caroline e Juliana pendentes (conversa há menos de 4 horas).
