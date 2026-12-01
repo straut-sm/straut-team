@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Guilherme (via Samuel): aprovou os 3 conteúdos finais de dezembro. Foto de 26/12 agendada no mLabs (17h30) com o ok dele, sem texto na imagem, em corte 4:5. Reels de 14/12 com ele (editar e subir); carrossel de 30/12 com o Design.
 - 2026-12-01 · Revisor: roteiros de 14, 26 e 30/12 revisados (trocas em Shared/straut/roteiros-2026-12-revisao.md). Aprendizado: não dizer "cada post" teve dia de produção; no fim de dezembro, evitar CTA "começar 2027 com isso pronto" (soa como prazo de entrega).
 
 - 2026-12-01 · Guilherme (via Samuel): todas as clientes estão autorizadas, por contrato, a aparecer no perfil da Straut (não perguntar de novo; não cobre pacientes). Reels de takes de 2026: ele escolhe as melhores produções, edita o vídeo e sobe no painel.
