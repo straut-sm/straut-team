@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Guilherme (via Samuel): as mãos da capa do carrossel de 16/12 não são de paciente. A foto do slide 4 do carrossel de 30/12 foi trocada; o carrossel está no painel.
 - 2026-12-01 · Revisor: arte de 30/12 (216ac223, 5 slides 4x5) liberada para o painel. Slide 4: pessoa na tela da câmera não identificada por mim; só vale se for cliente da Straut, nunca paciente.
 
 - 2026-12-01 · Samuel: artes de 03, 07, 16 e 22/12 trocadas no mLabs pelas versões 1080x1350 aprovadas pela Manu (mesmas datas e legendas). Carrossel de 30/12 aprovado no visual pela Manu; aguarda o Guilherme (slide 4) e não está no painel nem agendado. Confirmar com ele que as mãos da capa de 16/12 não são de paciente.
