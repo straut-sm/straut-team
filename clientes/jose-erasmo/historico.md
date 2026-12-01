@@ -5,6 +5,8 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Revisor: reels extras de 11/01 e 04/02 revisados (trocas em Shared/jose-erasmo/reels-extras-2027-revisao.md). Capacete (ficha CDC): um ou dois dedos acima das sobrancelhas; trocar após queda com batida ou dano. Pendente antes de publicar: CRM-SP e RQE, e como anunciar a neurocirurgia pediátrica.
+
 - 2026-12-01 · Guilherme (via Lari): próxima produção do Dr. José só em janeiro, ainda sem agendar. Não criar dia de produção agora; os 2 reels virais (DgS3QHCN6iC, DgL4PD-hzkx) ficam pendentes para essa produção.
 - 2026-12-01 · Guilherme (via Samuel): os 2 reels virais que o Dr. José gostou entram como extras: capacete em janeiro (11/01) e neurocirurgião em fevereiro (04/02). Dia de gravação ainda sem data.
 - 2026-12-01 · Guilherme (via Samuel): datas de dezembro a fevereiro reorganizadas no painel com 5 posts de novembro não publicados. Dez 16, jan 16, fev 15 (excedente de jan antes das reservas); fim de ano e férias mantidos (03, 07, 21, 24 e 30/12); sem domingos. "Dor na lombar" ficou fora: foi publicado em duplicidade e apagado do Instagram; o Guilherme vai apagar o bloco do painel.
