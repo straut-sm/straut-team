@@ -8,7 +8,7 @@ Semana de: 2026-11-30 (segunda-feira)
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
 | Avisos | 3 | 1 | 2026-11-30 |
-| Sugestão: reels viral | 1 | 0 | |
+| Sugestão: reels viral | 1 | 1 | 2026-12-01 |
 | Sugestão: stories da semana | 1 | 1 | 2026-11-30 |
 
 A mensagem de boa semana (segunda, 9h) não conta no limite.
@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (R13, 10:02): reels virais da semana enviados (3, aba Tendências liberada) com o link da página · entregue, sem reação até o envio.
 - 2026-11-30 · Lari (16:27, pedido do Guilherme): stories da semana enviados, 4 ideias e link · entregue, sem reação até o envio.
 - 2026-11-30 · Lari (R12, 14h): stories da semana (liberada) não enviados: mensagem às 12:31 (regra das 4 horas) · pendente até o Guilherme pedir.
 - 2026-11-30 · Lari: lembrete (12:31, ok do Guilherme) para aprovar os roteiros de dezembro antes da produção de quinta · entregue, aguardando.

@@ -8,7 +8,7 @@ Semana de: 2026-11-30 (segunda-feira)
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
 | Avisos | 3 | 0 | |
-| Sugestão: reels viral | 1 | 0 | |
+| Sugestão: reels viral | 1 | 1 | 2026-12-01 |
 | Sugestão: stories da semana | 1 | 1 | 2026-11-30 |
 
 A mensagem de boa semana (segunda, 9h) não conta no limite.
@@ -30,6 +30,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (R13, 10:02): reels virais da semana enviados (2, aba Tendências liberada) com o link da página · entregue, sem reação até o envio.
 - 2026-11-30 · Lari: ideias de stories da semana (4, aba Tendências liberada) enviadas às 14:02 com o link da página · entregue, sem reação até o envio.
 - 2026-11-30 · Lari: mensagem de boa semana enviada às 09:02 (não conta nos limites) · entregue.
 - 2026-11-26 · Lari: apresentação enviada no grupo do WhatsApp (não conta nos limites) · entregue, sem resposta até o envio.
