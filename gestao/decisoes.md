@@ -5,6 +5,10 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-11-30 · **Resumo diário e conversa nova** (Guilherme): Designer (23h), Manu (23h10), Revisor
+  (23h20), Lari (23h30), Copy (23h40) e Samuel (23h50) gravam as pendências em `notas/estado.md` e
+  recomeçam a conversa. O limite do resumo automático do Claude não foi alterado. Medir o gasto de
+  01/12 e 02/12 e revisar em 03/12.
 - 2026-11-30 · **Economia de tokens** (relatório em `OpenBot/Shared/gestao/uso-de-tokens-2026-11-26-a-30.md`:
   983 milhões de tokens em 5 dias, 95% de releitura de conversa). Aprovado pelo Guilherme e aplicado:
   Samuel, Manu, Designer e Pablo no Claude Sonnet 5.5; Copy no Opus 5.5; Revisor e Lari no Sonnet 5.5;
