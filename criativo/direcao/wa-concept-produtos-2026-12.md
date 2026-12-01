@@ -89,3 +89,24 @@ outra luz e outra escala. Regras para refazer:
 **Melhor solução:** fotografar os 3 produtos de verdade, com o celular na altura do produto, de frente
 e em 3/4, em pé sobre uma mesa clara perto da janela e sem flash (de 4 a 6 fotos de cada). Com essas
 fotos, o Designer refaz o "em pé" com perspectiva real.
+
+## 2026-12-01 · novo caminho (só existem as fotos de cima)
+O Guilherme gerou 3 packshots com IA, a partir das fotos reais, e aprovou a qualidade como padrão:
+`OpenBot/Shared/wa-produtos/referencia-guilherme/`:
+- IMG_8747: gloss vermelho em pé, de frente;
+- IMG_8748: sérum Nutcilia deitado em 3/4;
+- IMG_8749: gloss perolado em 3/4.
+
+**Como fazer as 9 imagens:**
+1. Gerar cada cena com a ferramenta de imagem do OpenBot (`generate_image`), usando como referência
+   o packshot do produto e a foto original (rótulo). O prompt descreve o cenário, a luz e o ângulo da
+   seção correspondente acima, e pede "the exact same product as the reference, same label, same
+   cap, same proportions".
+2. O ângulo de cada imagem é diferente: em pé de frente, em 3/4, deitado visto de cima e macro de
+   detalhe. A IA gera a perspectiva e as sombras junto com a cena (não é mais recorte colado).
+3. **Conferência obrigatória do produto:** formato da tampa, logo "waCONCEPT BY DANI SHIMIZU", texto
+   "Gloss Labial" e, no sérum, "LANUT NUTCILIA" e "5ml". Se algum texto sair torto ou errado,
+   sobreponha o rótulo recortado do packshot com a mesma perspectiva, ou gere de novo.
+4. **Cor fiel:** o gloss vermelho é framboesa (compare com a IMG_8730). Se sair rosa-chiclete demais,
+   corrija o tom.
+5. Continua valendo: sem pessoa nem mão gerada, sem texto na imagem, sem logo da WA no sérum.
