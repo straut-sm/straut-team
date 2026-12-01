@@ -3,7 +3,7 @@
 2026-12-01 · Estratégia. Aprovados pelo Guilherme (via Samuel); até 2 extras por mês. Origem: aba Tendências, semana de 30/11. Não dependem das perguntas de janeiro. Gravação sem data. Não repetir tema se o mês ganhar outros extras.
 
 ## 11/01/2027 (seg) · reels falado curto · capacete
-- Bloco no painel: criar (`roteiro`, formato planejado `reels`).
+- Bloco no painel: 8bb3f99d (criado pelo Copy em 2026-12-01).
 - Referência: tendência d64b73a4 · @ladyspinedoc · https://www.instagram.com/reel/DgS3QHCN6iC/
 - Como adaptar (do painel): escolher uma crença de pais sobre capacete em bicicleta ou patinete e responder com a foto do equipamento ao fundo. Combina com férias sem trauma.
 - Pilar: prevenção e utilidade. Objetivo: alcance.
@@ -14,7 +14,7 @@
 - Não repetir: 07/12 (da56e885, cama elástica, bicicleta e patinete) e 23/01 (35338ca9, pronto-socorro depois de acidente de patinete). Aqui o assunto é só a crença sobre o capacete.
 
 ## 04/02/2027 (qui) · reels falado · tornar-se neurocirurgião
-- Bloco no painel: criar (`roteiro`, formato planejado `reels`).
+- Bloco no painel: 11f362b8 (criado pelo Copy em 2026-12-01).
 - Referência: tendência 37990a6d · @rodoskouian · https://www.instagram.com/reel/DgL4PD-hzkx/
 - Como adaptar (do painel): três momentos da formação (HC da USP, Sabará, hoje) e o que cada um mudou no jeito de atender. Sem autopromoção.
 - Pilar: quem é esse médico. Objetivo: conexão.
