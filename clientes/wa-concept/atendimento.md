@@ -23,7 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-12-01 | Post dos produtos de hoje enviado à Dani para aprovar (16:24); vídeo para 02/12 ainda a mostrar | Dani reprovou o visual (quer fundo rústico) | Aguardando ajuste da Manu / resposta do Guilherme |
+| 2026-12-01 | Post dos produtos: nova versão enviada 17:34; Dani (18:38) disse que hoje ficaria tarde para postar; Guilherme respondeu às 18:43 (tirou o produto de cílios da 1ª imagem, posta agora) e mandou foto | Guilherme | Aguardando aprovação/resposta da Dani; vídeo de 02/12 ainda a mostrar |
 | 2026-11-30 | Dani quer ver os 2 conteúdos (carrossel dos produtos e vídeo com takes) antes de postar; o carrossel tinha sido informado para 30/11 | Guilherme / Samuel | URGENTE: não postar sem ela ver; aguardando resposta |
 | 2026-11-30 | Dani pergunta se são dois conteúdos (carrossel dos produtos e vídeo de takes); quer trocar a capa/copy do vídeo; mandou legenda para os produtos | Guilherme | Aguardando resposta (visto às 17h) |
 | 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09 a 16:33, também como arquivo). Guilherme pediu à Lari para não se ocupar das fotos |
