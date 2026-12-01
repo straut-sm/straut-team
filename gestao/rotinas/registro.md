@@ -8,6 +8,7 @@ Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
 ---
 
+- 2026-12-01 09:00 · Samuel · R04 pedido de produção · janeiro/2027 pedido à Estratégia (gestao/rotinas/pedido-producao-2027-01.md): Caroline 16, Juliana 3, Straut 10, WA 12; Dr. José já tem 16 de 16. Pauta de janeiro não existia; aguarda plano e perguntas.
 - 2026-12-01 07:03 · Analista · R19 · sincronizados 3 perfis (WA Concept: 17 posts, 44 dias de seguidores até 29/11=26.745; Dr. José: 15 posts, 20 dias até 29/11=1.256; Straut: 0 posts, 1 dia até 29/11=178), 0 divergências no GET; arquivo para WA feed/reels e José reels, transcrição conferida para José feed e seguidores de todos; top 3 do mês vazio (01/12); Dra. Juliana e Dra. Caroline puladas (sem Instagram no mLabs).
 - 2026-11-30 14:05 · Lari · R12 stories · semana 30/11 liberada para as 4; enviado só ao Dr. José (14:02); WA, Caroline e Juliana pendentes (conversa há menos de 4 horas).
 - 2026-11-30 13:00 · Samuel · R03 novidades · 1ª execução (desde 27/11): roteiro "Os produtos próprios" (WA, 30/11) avançado para foto e enviado à Manu; capas de 2 reels da Juliana (04/12 e 28/11) pedidas ao Design. 48 itens aguardando aprovação há mais de 48h (Juliana 31, WA 14, José 3), nenhum ajuste ou comentário novo.
