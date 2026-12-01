@@ -25,8 +25,8 @@ páginas dos carrosséis "Tem uma parte do corpo que entrega a sua idade", "O bo
 cronograma (Bioestimulador / Liftera / Redtouch). **Use as mesmas fontes, tamanhos e cores
 dessas páginas** (copie as caixas de texto; não troque fonte).
 
-**Formato:** **1080 × 1440 px (3:4)** (confirmado em 2026-11-28: é o formato de todos os carrosséis publicados dela), igual aos carrosséis publicados dela. Para esta cliente, vale
-no lugar do 1080 × 1350 da ficha do Design.
+**Formato:** **1080 × 1350 px (4:5)** (2026-12-01: a publicação agendada da Meta só aceita de 4:5 a 1,91:1; substitui o
+1080 × 1440 anterior). Mantenha texto e ilustrações sem esticar nem cortar.
 
 **Três fontes, cada uma com uma função:**
 1. **Script pincel** (a dos títulos "que entrega a sua idade", "O botox sumiu", "o verão"): só a
@@ -168,7 +168,7 @@ de mel.
 ---
 
 ## 3. Antes de entregar (checagem do Design)
-- [ ] 1080 × 1440, um PNG por slide, na ordem do roteiro.
+- [ ] 1080 × 1350, um PNG por slide, na ordem do roteiro.
 - [ ] Texto igual ao do roteiro aprovado (nenhuma palavra a mais ou a menos).
 - [ ] Fontes e cores copiadas do arquivo-base; no máximo 2 assinaturas por slide.
 - [ ] Nenhuma pessoa, pele ou resultado gerado por IA; nenhum antes e depois.
@@ -212,7 +212,7 @@ URL: `https://images.unsplash.com/<código>?w=2160&q=85`
 | 28/12 | 7 | cabelo castanho de costas, fundo escuro | `photo-1730740505665-511513481bce` |
 
 Ajuste das fotos: tom quente (puxe levemente para o âmbar se vierem frias), um pouco de grão, e
-corte em 1080 × 1440 deixando a área do texto livre. O vermelho do 22/12 sai: nenhuma foto boa
+corte em 1080 × 1350 deixando a área do texto livre. O vermelho do 22/12 sai: nenhuma foto boa
 tinha o acento sem marca de produto.
 
 2026-11-28 · Manu: foto de procedimento só sem rosto de paciente (sem olhos, nariz e boca), mesmo que já tenha sido publicada antes.
@@ -225,3 +225,5 @@ tinha o acento sem marca de produto.
 - Formato 1080 × 1920, no mesmo sistema dos carrosséis: foto inteira com grão leve, título em serifada mais script, dentro da área segura central.
 - Não use quadro de vídeo com texto queimado nem com rosto de paciente. Use foto limpa do ensaio da clínica (`Tezza-*` no Drive).
 - 04/12 (SPA capilar): Tezza-7268, com a Dra. Ju na porta do ID SPA. 28/11 (CoolFase): Tezza-4897, com o aparelho de frente.
+
+2026-12-01 · Manu (aviso do Samuel): formato passa a 1080 × 1350 em todos os carrosséis, inclusive os já feitos em 3:4 e ainda não publicados. Os PNGs em 1440 precisam ser reexportados antes do agendamento.
