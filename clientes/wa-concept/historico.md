@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Guilherme: post dos produtos (6702c48d) publicado por ele; no painel virou carrossel (3 imagens) e está marcado como publicado (18:59). Tarefa encerrada.
 - 2026-12-01 · Guilherme: a Dani aprovou a imagem rústica do post dos produtos (6702c48d). Ele trocou manualmente no painel pela wa-rustico-4x5-v3.png (1080x1350). Status no painel segue aguardando aprovação; agendar só com o ok dele.
 - 2026-12-01 · Guilherme (via Samuel): o post de 01/12 dos produtos (6702c48d) voltou de carrossel para foto (1080x1350, legenda da Dani) e está no painel aguardando aprovação; a Lari foi liberada a enviar para a Dani aprovar.
 - 2026-12-01 · Revisor: textos do carrossel do gloss (6702c48d, slides 2 a 4 e legenda) aprovados sem ajustes. Publicar só com o ok da Dani; falta checagem das artes finais.
