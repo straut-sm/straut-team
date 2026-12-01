@@ -23,7 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-12-01 | Post dos produtos de hoje enviado à Dani para aprovar (16:24); vídeo para 02/12 ainda a mostrar | Cliente (Dani) | Aguardando o ok dela |
+| 2026-12-01 | Post dos produtos de hoje enviado à Dani para aprovar (16:24); vídeo para 02/12 ainda a mostrar | Dani reprovou o visual (quer fundo rústico) | Aguardando ajuste da Manu / resposta do Guilherme |
 | 2026-11-30 | Dani quer ver os 2 conteúdos (carrossel dos produtos e vídeo com takes) antes de postar; o carrossel tinha sido informado para 30/11 | Guilherme / Samuel | URGENTE: não postar sem ela ver; aguardando resposta |
 | 2026-11-30 | Dani pergunta se são dois conteúdos (carrossel dos produtos e vídeo de takes); quer trocar a capa/copy do vídeo; mandou legenda para os produtos | Guilherme | Aguardando resposta (visto às 17h) |
 | 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09 a 16:33, também como arquivo). Guilherme pediu à Lari para não se ocupar das fotos |
@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (visto às 17h): Dani (16:37-16:38) viu o post de hoje e não gostou: prefere fundo rústico (mandou imagem de referência feita no chat), não céu/nuvem, combina mais com a estética WA; disse que não achou a imagem do fortalecedor · relatado ao Guilherme; comentário visual repassado à Manu; nada enviado à Dani.
 - 2026-12-01 · Lari (16:31, texto do Guilherme): explicado à Dani que o post de hoje fica como foto com destaque para o gloss labial (autoral), em vez do carrossel com todos os produtos · entregue.
 - 2026-12-01 · Lari (16:24, liberado pelo Guilherme via Samuel): enviado à Dani o post dos produtos de hoje (bloco 6702c48d, agora foto, legenda dela) para aprovar, com o link da página · entregue, aguardando o ok. Quando ela responder, avisar o Samuel com as palavras dela (agenda só com ok do Guilherme).
 - 2026-12-01 · Guilherme informou que mudou o post de hoje (produtos, bloco 6702c48d) para carrossel · nada enviado à Dani.
