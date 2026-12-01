@@ -141,3 +141,15 @@ Ele gera as imagens com 5 prompts da Manu; o Designer parou. Ordem: 1 capa sem t
 `Shared/wa-concept/carrossel-6702c48d-gloss.md`. Prompts ainda não testados.
 Conferir contra a foto real: o packshot de IA do sérum (IMG_8748) escreve "Oligopeptídeos" (o real diz "Copper Peptídeo");
 o do vermelho (IMG_8747) está mais rosa que o produto.
+
+## 2026-12-01 · imagem dos dois gloss no espelho com céu (pedido do Guilherme)
+Referências (`OpenBot/Shared/Transfers/96b96d8c-f62f-462e-a61e-d065f15b732f/`): `IMG_8809.jpg` (composição e luz; não copiar a
+marca), `IMG_8749.png` (perolado), `IMG_8747.png` (forma do vermelho). Rótulo e cor valem pelas fotos reais:
+`wa-produtos/originais/IMG_8730.jpg` e `carrossel-2026-12/base/Tezza-0464.jpg` e `Tezza-3649.jpg`.
+- Espelho refletindo céu azul suave com nuvens brancas; leve grão de filme, luz de dia difusa, cores um pouco lavadas.
+- Vermelho em pé sobre a base, à direita e mais ao fundo; perolado deitado em diagonal, à esquerda e à frente. Os dois com
+  reflexo nítido e sombra de contato. Vertical 4:5 (1080×1350), com respiro no topo. Sem mãos, sem objetos, sem texto extra.
+- Escrita, letra por letra. Perolado: `GLOSS LABIAL` / logo `waCONCEPT` / `BY DANI SHIMIZU`. Vermelho: `Gloss Labial`
+  (cursiva) / logo `waCONCEPT` / `BY DANI SHIMIZU`. A IMG_8747 erra "DANI SHIMIZU" e está rosa demais: não copiar dela o
+  texto nem a cor (framboesa, como a IMG_8730). Sem o texto miúdo da lateral à vista.
+- Saída: `OpenBot/Shared/wa-produtos/espelho-ceu/`.
