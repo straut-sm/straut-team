@@ -153,3 +153,7 @@ marca), `IMG_8749.png` (perolado), `IMG_8747.png` (forma do vermelho). Rótulo e
   (cursiva) / logo `waCONCEPT` / `BY DANI SHIMIZU`. A IMG_8747 erra "DANI SHIMIZU" e está rosa demais: não copiar dela o
   texto nem a cor (framboesa, como a IMG_8730). Sem o texto miúdo da lateral à vista.
 - Saída: `OpenBot/Shared/wa-produtos/espelho-ceu/`.
+
+Resultado (2026-12-01): `espelho-ceu/wa-gloss-espelho-ceu-v4.png` é a melhor versão; composição e cor boas, rótulo ainda
+com três letras fracas (B de LABIAL, o "o" de Gloss e o T de CONCEPT no vermelho). Aprendizado: a geração erra o texto dos
+rótulos; aplicar o rótulo em editor, em resolução maior que 1080, e conferir com zoom.
