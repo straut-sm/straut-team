@@ -5,6 +5,13 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-11-30 · **Economia de tokens** (relatório em `OpenBot/Shared/gestao/uso-de-tokens-2026-11-26-a-30.md`:
+  983 milhões de tokens em 5 dias, 95% de releitura de conversa). Aprovado pelo Guilherme e aplicado:
+  Samuel, Manu, Designer e Pablo no Claude Sonnet 5.5; Copy no Opus 5.5; Revisor e Lari no Sonnet 5.5;
+  Estratégia, Analista e Social Media no Gemini 4 Hydrogen. Reserva automática: Gemini 4 Hydrogen para
+  os bots do Claude e Claude Sonnet 5.5 para os bots do Gemini. Regras 8 (um retorno só, no fim da
+  tarefa) e 9 (imagem aberta uma vez) na seção 12 de `equipe/regras-gerais.md`.
+
 - 2026-11-30 · **Manu, Lari e Pablo reportam direto ao Guilherme** (para economizar tokens): não mandam
   relatório nem aviso ao Samuel a cada tarefa. Só acionam o Samuel para o que só ele faz (avançar,
   enviar para aprovação, dias de produção, publicado e Lixeira no painel; agendar e postar no mLabs;

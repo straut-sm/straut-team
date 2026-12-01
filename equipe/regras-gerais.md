@@ -218,3 +218,10 @@ Cada mensagem entre bots e cada arquivo lido custa. Estas regras valem para todo
 6. **Mensagens curtas.** Para o Guilherme e entre bots: listas curtas, sem repetir o que o outro já
    sabe. Sem "estou começando" e "terminei" quando o resultado já mostra isso.
 7. **Rotina sem nada a fazer não manda mensagem** (já vale para todas; ver `referencias/rotinas-seguras.md`).
+8. **Um retorno só, no fim da tarefa (Guilherme, 2026-11-30).** Entre bots, não mande "aguardando",
+   "recebido", "pedi ao Copy", "já comecei" nem status no meio do caminho. Quem pediu recebe UMA
+   mensagem quando a tarefa termina ou trava (com o motivo). Mensagem só informativa não se responde.
+   Cada mensagem acorda o outro bot com a conversa inteira: é o que mais gasta.
+9. **Imagem aberta uma vez.** Abra uma imagem só quando precisar avaliá-la, em uma tarefa curta, e
+   registre a conclusão por escrito. Para conferir se um arquivo subiu, use nome, tamanho e ordem, sem
+   abrir de novo.
