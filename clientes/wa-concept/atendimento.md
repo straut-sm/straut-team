@@ -23,7 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-12-01 | Dani aguarda os conteúdos (carrossel prometido para hoje, vídeo para 02/12), com aprovação dela antes de publicar | Guilherme / Samuel | Respondeu "aguardando" às 12:05 de 01/12 |
+| 2026-12-01 | Post dos produtos de hoje enviado à Dani para aprovar (16:24); vídeo para 02/12 ainda a mostrar | Cliente (Dani) | Aguardando o ok dela |
 | 2026-11-30 | Dani quer ver os 2 conteúdos (carrossel dos produtos e vídeo com takes) antes de postar; o carrossel tinha sido informado para 30/11 | Guilherme / Samuel | URGENTE: não postar sem ela ver; aguardando resposta |
 | 2026-11-30 | Dani pergunta se são dois conteúdos (carrossel dos produtos e vídeo de takes); quer trocar a capa/copy do vídeo; mandou legenda para os produtos | Guilherme | Aguardando resposta (visto às 17h) |
 | 2026-11-30 | Foto dos produtos (celular, boa luz, fundo neutro) para o carrossel. (30/11: Guilherme pediu à Lari para não se ocupar das fotos) | Cliente (Dani) | Fotos chegaram no grupo em 30/11 (16:09 a 16:33, também como arquivo). Guilherme pediu à Lari para não se ocupar das fotos |
@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (16:24, liberado pelo Guilherme via Samuel): enviado à Dani o post dos produtos de hoje (bloco 6702c48d, agora foto, legenda dela) para aprovar, com o link da página · entregue, aguardando o ok. Quando ela responder, avisar o Samuel com as palavras dela (agenda só com ok do Guilherme).
 - 2026-12-01 · Guilherme informou que mudou o post de hoje (produtos, bloco 6702c48d) para carrossel · nada enviado à Dani.
 - 2026-12-01 · Lari (visto às 13h): Dani (12:05) disse que fica aguardando os conteúdos · relatado ao Guilherme com resposta sugerida, nada enviado à Dani.
 - 2026-12-01 · Lari (12h): avisado o Guilherme (uma única vez) que os roteiros de dezembro (14 no painel), pedidos em 27/11 e lembrados em 30/11, seguem sem aprovação há mais de 2 dias úteis · nada enviado à cliente.
