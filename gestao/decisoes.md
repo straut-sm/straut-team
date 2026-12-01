@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-12-01 · **Autorização de imagem no perfil da Straut** (Guilherme): todas as clientes autorizam, no contrato, aparecer no perfil da Straut. Não perguntar de novo. Vale para as clientes; sobre pacientes delas nada foi dito, e a regra do CFM continua.
 - 2026-11-30 · **Resumo diário e conversa nova** (Guilherme): Designer (23h), Manu (23h10), Revisor
   (23h20), Lari (23h30), Copy (23h40) e Samuel (23h50) gravam as pendências em `notas/estado.md` e
   recomeçam a conversa. O limite do resumo automático do Claude não foi alterado. Medir o gasto de

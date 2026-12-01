@@ -22,3 +22,5 @@
 | Referências e tendências | Social Media (sem sugestões semanais) |
 | Roteiros e legendas (cria o bloco no painel depois do Revisor) | Copy → Revisor |
 | Guia visual e direção de gravação | Manu |
+
+Imagem de clientes (Guilherme, 2026-12-01): todas autorizam, por contrato, aparecer neste perfil; não perguntar de novo. Não cobre pacientes.
