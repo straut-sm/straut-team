@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-12-01 · **Designer no Gemini, imagens sem créditos do OpenBot** (Guilherme): Gemini conectado por chave de API; Designer em gemini-4-hydrogen (reserva Claude Sonnet 5.5). O subagente nativo image-generator gerou imagem de teste sem gastar créditos do OpenBot (custo vai para a chave Google). Sai em 896x1200 (3:4): para o feed, cortar para 4:5 (1080x1350). Nunca usar openbot.generate_image sem ok do Guilherme. Pessoas, pacientes e rótulos reais: só fotos reais (regra da Manu).
 - 2026-12-01 · **Conteúdos extras** (Guilherme): até 2 por cliente por mês, acima da meta; mais que isso, reorganizar a ordem de publicações.
 - 2026-12-01 · **Demandas de arte passam pela Manu** (Guilherme): o Samuel não pede arte direto ao Design. A Manu define os prompts e a direção e analisa a qualidade criativa antes de a arte chegar ao Guilherme.
 - 2026-12-01 · **Autorização de imagem no perfil da Straut** (Guilherme): todas as clientes autorizam, no contrato, aparecer no perfil da Straut. Não perguntar de novo. Vale para as clientes; sobre pacientes delas nada foi dito, e a regra do CFM continua.
