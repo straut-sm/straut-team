@@ -24,7 +24,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-12-01 | Avisou que precisa gravar o áudio de outro reel (instagram.com/reel/DgFKkxPhdZ-); os 2 reels virais que gostou vão para a próxima produção (pedido à Analista) | Cliente (áudio) / Guilherme (data e mês da produção, perguntado pelo Samuel) | Reels ainda fora da lista de roteiros |
+| 2026-12-01 | Avisou que precisa gravar o áudio de outro reel (instagram.com/reel/DgFKkxPhdZ-); os 2 reels virais que gostou vão para a próxima produção (pedido à Analista) | Cliente (áudio) / Samuel (reels para a produção de janeiro) | Próxima produção só em janeiro, agendamento depois (Guilherme, 01/12) |
 
 ## Preferências percebidas
 - _—_
