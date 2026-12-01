@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (17:34, pedido do Guilherme): enviada à Dani a nova versão do post dos produtos (fundo rústico, conforme a orientação dela das 16:37), com o link da página, reforçando que é uma foto e não um carrossel · entregue, aguardando o ok. Ela também disse que não achou a imagem do fortalecedor (sem resposta específica).
 - 2026-12-01 · Lari (visto às 17h): Dani (16:37-16:38) viu o post de hoje e não gostou: prefere fundo rústico (mandou imagem de referência feita no chat), não céu/nuvem, combina mais com a estética WA; disse que não achou a imagem do fortalecedor · relatado ao Guilherme; comentário visual repassado à Manu; nada enviado à Dani.
 - 2026-12-01 · Lari (16:31, texto do Guilherme): explicado à Dani que o post de hoje fica como foto com destaque para o gloss labial (autoral), em vez do carrossel com todos os produtos · entregue.
 - 2026-12-01 · Lari (16:24, liberado pelo Guilherme via Samuel): enviado à Dani o post dos produtos de hoje (bloco 6702c48d, agora foto, legenda dela) para aprovar, com o link da página · entregue, aguardando o ok. Quando ela responder, avisar o Samuel com as palavras dela (agenda só com ok do Guilherme).
