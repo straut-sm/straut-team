@@ -5,6 +5,8 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-01 · Revisor: artes 4x5 de 01, 03, 07, 16 e 22/12 liberadas para troca no painel (mesmo texto e fotos).
+
 - 2026-12-01 · Guilherme (via Samuel): carrossel de 30/12 agendado no mLabs às 14h com o ok dele (confirmou que a mulher no visor do slide 4 não é paciente). Pediu que o painel receba as artes 4:5 de 01, 03, 07, 16 e 22/12; pedido ao Design. Dezembro: 9 de 10 agendados; falta o Reels de 14/12.
 - 2026-12-01 · Guilherme (via Samuel): as mãos da capa do carrossel de 16/12 não são de paciente. A foto do slide 4 do carrossel de 30/12 foi trocada; o carrossel está no painel.
 - 2026-12-01 · Revisor: arte de 30/12 (216ac223, 5 slides 4x5) liberada para o painel. Slide 4: pessoa na tela da câmera não identificada por mim; só vale se for cliente da Straut, nunca paciente.
