@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Guilherme informou que mudou o post de hoje (produtos, bloco 6702c48d) para carrossel · nada enviado à Dani.
 - 2026-12-01 · Lari (visto às 13h): Dani (12:05) disse que fica aguardando os conteúdos · relatado ao Guilherme com resposta sugerida, nada enviado à Dani.
 - 2026-12-01 · Lari (12h): avisado o Guilherme (uma única vez) que os roteiros de dezembro (14 no painel), pedidos em 27/11 e lembrados em 30/11, seguem sem aprovação há mais de 2 dias úteis · nada enviado à cliente.
 - 2026-12-01 · Lari: reels virais pendentes. Como é o primeiro envio, mandar junto a explicação (pedido do Guilherme): ideias em alta no Instagram para replicar no perfil; se gostar, ela grava para a straut editar ou o roteiro entra na próxima produção.
