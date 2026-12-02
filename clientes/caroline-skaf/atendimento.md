@@ -24,13 +24,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta |
+| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta; cobrada em 02/12 (10:09) só sobre dia/horário da produção |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (10:09, pedido do Guilherme via Samuel): cobrado da Dra. Carol o dia e o horário da produção de conteúdo (ela citou 21/12 ou a semana anterior) · entregue, aguardando. Quando responder, passar a data ao Samuel (ele cria o dia no painel).
 - 2026-12-01 · Lari (10:12, pedido do Guilherme, texto editado por ele): explicado como funcionam os reels virais (ideias em alta para replicar; ela/ele grava para a straut editar ou o roteiro entra na próxima produção) · entregue.
 - 2026-12-01 · Lari (R13, 10:01): reels viral da semana enviado (1, aba Tendências liberada) com o link da página · entregue, sem reação até o envio.
 - 2026-11-30 · Lari: ideias de stories da semana (3, aba Tendências liberada) enviadas às 16:48 (pedido do Guilherme) com o link da página · enviada.
