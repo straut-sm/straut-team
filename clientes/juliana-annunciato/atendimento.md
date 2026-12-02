@@ -26,13 +26,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 |---|---|---|---|
 | 2026-11-27 | Aprovação dos roteiros de dezembro (produção de 03/12 confirmada por ela em 27/11) | Cliente (Dra. Ju) | Aguardando aprovação (lembrado em 01/12) |
 | 2026-12-01 | Ideias dela: protetor solar no Dezembro Laranja; filmar pacientes colocando o pedido na caixinha; reels 2 para falar de cabelo, gravar quinta (03/12) | Guilherme (alinhar e retornar) | Respondido em 01/12 que vamos alinhar com a equipe para quinta; retorno prometido, pendente |
-| 2026-12-02 | Tema extra: produtos coreanos para o couro cabeludo, 'hot ou hype?' | Copy (roteiro como conteúdo extra) | Cliente avisada em 02/12 (09:25); roteiro pedido à Copy |
+| 2026-12-02 | Tema extra: produtos coreanos para o couro cabeludo, 'hot ou hype?' | Copy (roteiro como conteúdo extra) | Roteiro feito e aprovado pelo Revisor; cliente avisada em 02/12 (09:39). Falta confirmar CRM/UF antes de publicar |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (09:39, pedido do Guilherme): Revisor aprovou o roteiro extra (produtos coreanos); avisada a Dra. Ju de que está no link da produção de 03/12 · entregue, aguardando. Pendente antes de PUBLICAR: confirmar UF do CRM na legenda.
 - 2026-12-02 · Lari (09:28, pedido do Guilherme): enviado à Dra. Ju o link do dia de produção de 03/12 (9 vídeos de dezembro como prioridade) · entregue, aguardando.
 - 2026-12-02 · Lari (09:25, ok do Guilherme): respondido à Dra. Ju que a equipe vai montar um roteiro extra com o tema dos produtos coreanos; pedido enviado à Copy · entregue.
 - 2026-12-01 · Lari (visto em 02/12, 9h): Dra. Ju (21:06) sugeriu mais um tema para quinta: produtos coreanos para o couro cabeludo, 'hot ou hype?' · relatado ao Guilherme com resposta sugerida, nada enviado.
