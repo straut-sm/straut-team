@@ -33,6 +33,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari: Guilherme apagou do grupo a pergunta das 14:46 (UF do CRM/RQE), pois a equipe já tinha os dados. Nada pendente com a Dra. sobre isso.
 - 2026-12-02 · Lari: Guilherme confirmou que o RQE 51.127 está correto (assinatura: CRM-SP 140.346 · RQE 51.127); Samuel, Revisor e Copy avisados. Pergunta feita à Dra. no grupo (14:46) fica sem efeito se ela não responder.
 - 2026-12-02 · Lari: Guilherme informou que o CRM 140.346 é de SP; Samuel, Revisor e Copy avisados. RQE 51.127 segue sem confirmação dela (pergunta no grupo às 14:46, sem resposta).
 - 2026-12-02 · Lari (14:46, pedido do Guilherme e do Samuel): avisada a Dra. Ju de que estamos adequando o padrão de postagens às regras de divulgação para médicos; perguntado de qual UF é o CRM 140.346 e se o RQE 51.127 está correto (trava a publicação dos posts) · entregue, aguardando. Resposta vai ao Samuel.
