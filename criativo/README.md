@@ -6,6 +6,7 @@ Biblioteca visual da Straut, usada por todas as clientes.
 |---|---|
 | [`referencias.md`](referencias.md) | Referências visuais gerais: link, o que observar, por que funciona |
 | [`prompts.md`](prompts.md) | Prompts visuais que funcionaram (imagem de apoio, direção de foto e de vídeo) |
+| [`regras-capas-de-reels.md`](regras-capas-de-reels.md) | Ordem de escolha da imagem das capas de reels (foto da cliente e do tema primeiro; quadro do vídeo só se faltar) |
 
 As referências e prompts de uma cliente só ficam na pasta dela
 (`clientes/<slug>/identidade-visual.md` e `clientes/<slug>/referencias-visuais.md`).
