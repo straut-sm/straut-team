@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Samuel): roteiro do carrossel aa88e559 (Dezembro Laranja, 05/12) enviado para aprovação da Dra.; arte pronta em Shared/caroline-skaf/dezembro-laranja-aa88e559/png (sobe após a aprovação).
 - 2026-12-02 · Revisor: carrossel Dezembro Laranja aa88e559 (05/12, 5 slides 1080×1350, roteiro ainda sem aprovação da Dra.) conferido: assinatura "Dra. Caroline Skaf · Dermatologista · CRM-SP 117545 · RQE 20106" no formato certo; sem lesão real, sem paciente, tubo sem rótulo. Ajustes: indicar avaliação com dermatologista no slide 3 (hoje só a legenda diz) e aumentar a assinatura do slide 5 para ler bem no celular.
 - 2026-12-02 · Guilherme (via Samuel): reels de 28/11 e 30/11 não saíram e dezembro (16 roteiros) segue sem envio. Reorganização só depois que a Dra. confirmar o dia de produção; Lari cobra a resposta.
 - 2026-12-01 · Estratégia: plano e pauta de janeiro/2027 (calendario/2027-01.md); produção parada até as respostas do Passo 1.
