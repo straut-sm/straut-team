@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Lari): RQE 51.127 confirmado. Assinatura oficial: "Dra. Juliana Annunciato · Dermatologista · CRM-SP 140.346 · RQE 51.127".
 - 2026-12-02 · Revisor: assinatura oficial liberada pelo Guilherme (via Lari): "CRM-SP 140.346 · RQE 51.127" (RQE confirmado por ele, não pela Dra.). Slide 9 do 81b7ae35 e slide 7 do 8a60a3d1 reexportados com a assinatura correta, 32 px, algarismos alinhados: aprovados (checagem curta). Pendência de CRM/UF nas legendas e artes da Dra. Juliana fica resolvida; usar sempre esse formato.
 - 2026-12-02 · Guilherme (via Lari): CRM da Dra. é de SP: "CRM-SP 140.346" em legendas e artes. RQE 51.127 ainda sem confirmação dela.
 - 2026-12-02 · Guilherme (via Lari): o CRM 140.346 da Dra. Juliana é de São Paulo: "CRM-SP 140.346" nas legendas e artes. O RQE 51.127 ainda NÃO foi confirmado por ela (pergunta no grupo sem resposta); até confirmar, a assinatura só publica com o RQE validado. Registrado pelo Revisor.
