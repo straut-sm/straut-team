@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Samuel: reels extra be48e4b9 (produtos coreanos) posto em 1º na lista da gravação de 03/12; direção pedida à Manu. Data de publicação a definir (dezembro já tem 16/16; sugestão 09/12). Publicação bloqueada até confirmar a UF do CRM.
 - 2026-12-02 · Revisor: reels extra "Produtos coreanos para o couro cabeludo: hot ou hype?" (gravação 03/12): roteiro aprovado para gravar; legenda com 2 trocas (assinatura com nome, CRM+UF e RQE; frase "Frasco nenhum resolve" suavizada). Gravação: rótulo do frasco sem marca visível e nenhuma tela de paciente no tricoscópio. A Dra. confirma na gravação as afirmações sobre ginseng/centella e causas de queda. Aprendizado: toda legenda nova já nasce com a assinatura CRM/UF/RQE, para não repetir a pendência de 30/11.
 - 2026-12-01 · Guilherme (via Samuel): lista da produção de 03/12 organizada no painel: 9 vídeos de dezembro, fotos do carrossel "Acho chique" (22/12) e 10 vídeos de janeiro se der tempo; os demais carrosséis e fotos ficaram ocultos nesse dia.
 - 2026-12-01 · Guilherme (via Samuel): calendário reorganizado por causa da gravação de 03/12. Dez 16, jan 16, "Scalp care" para 02/02. Nenhum vídeo a gravar antes de 07/12; vídeos prontos CoolFase em 03/12 e SPA capilar em 04/12; fim de ano mantido (25 e 31/12). Janeiro ficou completo: o 3º roteiro novo planejado não cabe na meta.
