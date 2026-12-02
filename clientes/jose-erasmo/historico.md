@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Samuel): os reels de dezembro (02 a 28/12) foram gravados em 20/11; falta editar e subir os vídeos. Datas mantidas.
 - 2026-12-01 · Revisor: reels extras de 11/01 e 04/02 revisados (trocas em Shared/jose-erasmo/reels-extras-2027-revisao.md). Capacete (ficha CDC): um ou dois dedos acima das sobrancelhas; trocar após queda com batida ou dano. Pendente antes de publicar: CRM-SP e RQE, e como anunciar a neurocirurgia pediátrica.
 
 - 2026-12-01 · Guilherme (via Lari): próxima produção do Dr. José só em janeiro, ainda sem agendar. Não criar dia de produção agora; os 2 reels virais (DgS3QHCN6iC, DgL4PD-hzkx) ficam pendentes para essa produção.
