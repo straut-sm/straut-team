@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Samuel): foto d9bc5086 (03/12) aprovada por ele e já como foto; os 15 roteiros de dezembro restantes enviados para aprovação da Dra. Legendas sem assinatura: Copy acrescenta após a aprovação.
 - 2026-12-02 · Revisor: arte do post de foto d9bc5086 (03/12, "Vou viajar em janeiro...", 1080×1350, objetos de IA sem pessoa nem texto) aprovada: texto igual ao roteiro, legível, sem promessa. Pendência: a arte não leva CRM, então a legenda precisa terminar com "Dra. Caroline Skaf · Dermatologista · CRM-SP 117545 · RQE 20106" antes de publicar (hoje não tem). Nota de estilo da legenda: "Alguns pedem alguns dias" repete "alguns".
 - 2026-12-02 · Guilherme (via Samuel): roteiro do carrossel aa88e559 (Dezembro Laranja, 05/12) enviado para aprovação da Dra.; arte pronta em Shared/caroline-skaf/dezembro-laranja-aa88e559/png (sobe após a aprovação).
 - 2026-12-02 · Revisor: carrossel Dezembro Laranja aa88e559 (05/12, 5 slides 1080×1350, roteiro ainda sem aprovação da Dra.) conferido: assinatura "Dra. Caroline Skaf · Dermatologista · CRM-SP 117545 · RQE 20106" no formato certo; sem lesão real, sem paciente, tubo sem rótulo. Ajustes: indicar avaliação com dermatologista no slide 3 (hoje só a legenda diz) e aumentar a assinatura do slide 5 para ler bem no celular.

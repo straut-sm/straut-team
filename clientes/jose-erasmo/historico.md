@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Samuel): 5 carrosséis de dezembro (10, 12, 16, 21, 30/12) enviados para aprovação do Dr. Legendas sem CRM: Copy acrescenta "CRM-SP 102.971" após a aprovação.
 - 2026-12-02 · Revisor (info da Copy): CRM do Dr. José confirmado pelo Guilherme: "Dr. José Erasmo · CRM-SP 102.971" no fim das legendas (e7e160cb, 8bb3f99d, 11f362b8). Especialidade e RQE só entram depois de o RQE ser confirmado (CFM: especialidade só com RQE). Pendência de CRM resolvida; falta o RQE.
 - 2026-12-02 · Revisor: versão final da capa e7e160cb (gravada 16:56, texto de y≈1082 a 1420, ~80 px de folga no 1:1) aprovada; vale sobre a observação anterior de folga apertada. Aprendizado: antes de avaliar uma arte, conferir a hora de gravação do arquivo, porque o Designer reexporta em sequência.
 - 2026-12-02 · Revisor: capa e7e160cb reexportada (rótulo 40 px, medium, degradê mais escuro) aprovada. Observação aceita: no recorte 1:1 o título fica a ~25 px da borda de baixo e o topo da cabeça corta; no 4:5 e no 3:4 do grid está folgado.
