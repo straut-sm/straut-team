@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (18:53, pedido do Samuel com ok do Guilherme): avisado o Dr. José de que os 5 carrosséis de dezembro (10, 12, 16, 21 e 30/12) estão no painel; pedida a aprovação começando por 10 e 12/12, com o link da página · entregue, aguardando.
 - 2026-12-01 · Lari (12:05, ok do Guilherme): respondido ao Dr. José (que bom que gostou dos dois reels; áudio quando conseguir). Guilherme decidiu: os reels entram na próxima produção; pedido à Analista incluir na lista de roteiros · entregue.
 - 2026-12-01 · Lari (visto às 12h): Dr. José (10:16) gostou dos 2 reels virais e disse que precisa gravar o áudio de outro reel que citou; esqueceu pela correria · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-12-01 · Lari (10:12, pedido do Guilherme, texto editado por ele): explicado como funcionam os reels virais (ideias em alta para replicar; ela/ele grava para a straut editar ou o roteiro entra na próxima produção) · entregue.

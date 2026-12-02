@@ -31,6 +31,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (18:53, pedido do Samuel com ok do Guilherme): avisada a Dra. Carol de que os 15 roteiros de dezembro (04 a 30/12) estão no painel; pedida a aprovação começando por 04, 07 e 08/12, com o link da página · entregue, aguardando.
 - 2026-12-02 · Lari (14:47, pedido do Samuel com ok do Guilherme): avisada a Dra. Carol de que o roteiro do carrossel Dezembro Laranja (bloco aa88e559, post de 05/12) está no painel; pedida a aprovação até quinta 03/12, com o link do bloco · entregue, aguardando.
 - 2026-12-02 · Lari (10:09, pedido do Guilherme via Samuel): cobrado da Dra. Carol o dia e o horário da produção de conteúdo (ela citou 21/12 ou a semana anterior) · entregue, aguardando. Quando responder, passar a data ao Samuel (ele cria o dia no painel).
 - 2026-12-01 · Lari (10:12, pedido do Guilherme, texto editado por ele): explicado como funcionam os reels virais (ideias em alta para replicar; ela/ele grava para a straut editar ou o roteiro entra na próxima produção) · entregue.
