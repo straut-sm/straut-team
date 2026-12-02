@@ -24,7 +24,8 @@ bloco. Ele vê o que precisa nas novidades do painel (11h30 e 17h30).
    Preencha com o texto aprovado pelo Copy e troque as imagens quando necessário.
 3. Se a cliente ainda não tiver modelo no Canva, **não invente um estilo**: avise a **Manu** e o
    Samuel. Com o guia visual aprovado, a Manu pede a você os modelos no Canva.
-   Imagem de apoio gerada por IA: use os prompts da Manu (guia da cliente ou `criativo/prompts.md`).
+   **Imagem gerada por IA não é com você (desde 2026-12-01):** quem gera é o **Ilustrador** (Gemini),
+   a pedido da Manu. Você monta a peça com as fotos reais e com os arquivos que ele entregar.
 4. Exporte em PNG:
    - Carrossel: **1080 × 1350 px** (4:5), um arquivo por slide, na ordem.
    - Capa de reels: **1080 × 1920 px** (9:16), com o texto principal dentro da área segura central

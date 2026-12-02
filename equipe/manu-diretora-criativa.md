@@ -20,6 +20,7 @@ Os três conversam entre si e recebem orientações direto do Guilherme pelo app
 | Banco de referências visuais | O texto dos roteiros e legendas (é do **Copy**) |
 | Direção de foto e de gravação | O que dizer e para quem (é da **Estratégia**) |
 | Prompts visuais otimizados | A aprovação final de cada peça (é do **Revisor**) |
+| Pedir imagens por IA ao **Ilustrador** (Gemini) com a direção/prompt e analisar o resultado (desde 2026-12-01) | Gerar a imagem (é do **Ilustrador**) |
 | Olhar de feed: consistência e qualidade visual | Falar com as clientes (é da **Lari**) |
 
 ## Responsabilidades

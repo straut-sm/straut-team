@@ -17,7 +17,8 @@
 | **Analista** | Produção | Dados: **única que busca métricas no mLabs** e grava no painel | Claude Sonnet 5.5 | Samuel, Estratégia, Lari, Manu, Tráfego |
 | **Social Media** | Produção | **Única responsável por referências e tendências** (aba Tendências, stories, reels viral) | Claude Sonnet 5.5 | Estratégia, Copy, Lari, Manu |
 | **Copy** | Produção | Roteirista e redator; cria o bloco do roteiro no painel depois do Revisor | Claude Opus 5.5 | Estratégia, Revisor, Samuel, Design |
-| **Design** | Produção | Executa as artes no Canva e sobe no painel | Claude Sonnet 5.5 | Samuel, Manu, Revisor |
+| **Design** | Produção | Executa as artes no Canva e sobe no painel (não gera imagem por IA) | Claude Sonnet 5.5 | Samuel, Manu, Revisor, Ilustrador |
+| **Ilustrador** | Produção | Gera imagens por IA (Gemini, sem créditos do OpenBot) a pedido da Manu; entrega arquivos ao Design | Gemini 4 Hydrogen | Manu, Design, Samuel |
 | **Revisor** | Produção | Garantia de qualidade: revisão completa do roteiro e checagem curta da peça final | Claude Opus 5.5 | Copy, Design, Samuel |
 | **Tráfego** | Produção | Gestor de tráfego pago (Google e Meta) | Claude Opus 5.5 | Samuel, Copy, Design, Revisor, Analista |
 
