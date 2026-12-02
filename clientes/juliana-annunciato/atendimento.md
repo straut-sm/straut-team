@@ -33,6 +33,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari: Guilherme informou que o CRM 140.346 é de SP; Samuel, Revisor e Copy avisados. RQE 51.127 segue sem confirmação dela (pergunta no grupo às 14:46, sem resposta).
 - 2026-12-02 · Lari (14:46, pedido do Guilherme e do Samuel): avisada a Dra. Ju de que estamos adequando o padrão de postagens às regras de divulgação para médicos; perguntado de qual UF é o CRM 140.346 e se o RQE 51.127 está correto (trava a publicação dos posts) · entregue, aguardando. Resposta vai ao Samuel.
 - 2026-12-02 · Lari (visto 12h): Dra. Ju mandou 2º áudio (0:14, 11:28, não transcrito) e confirmou chegada às 8h30 na quinta (03/12) para gravar vídeo antes do procedimento; Beatriz (grupo operacional) pediu à Lari repassar à criação a inclusão do vídeo no roteiro, sem mensagem no grupo · repassado ao Copy; nada enviado à cliente.
 - 2026-12-02 · Lari (visto 11h): Dra. Ju mandou áudio de 32s (10:42, não transcrito) e a Beatriz respondeu no grupo; combinaram gravar um vídeo antes de um procedimento às 9h de uma pessoa que tem voo e sai até 10:30; Beatriz propôs chegar 8h/8h30 · relatado ao Guilherme, nada enviado pela Lari.
