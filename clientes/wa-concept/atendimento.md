@@ -23,6 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
+| 2026-12-02 | Recorde R09 (Analista): reels de 27/11 com 977 visualizações (634 de alcance), maior dos últimos 90 dias e 65,4% acima da média de 30 dias | Guilherme | Aguardando ok do Guilherme para avisar a Dani; nada enviado |
 | 2026-12-01 | Post dos produtos: nova versão enviada 17:34; Dani (18:38) disse que hoje ficaria tarde para postar; Guilherme respondeu às 18:43 (tirou o produto de cílios da 1ª imagem, posta agora) e mandou foto | Guilherme | Aguardando aprovação/resposta da Dani; vídeo de 02/12 ainda a mostrar |
 | 2026-11-30 | Dani quer ver os 2 conteúdos (carrossel dos produtos e vídeo com takes) antes de postar; o carrossel tinha sido informado para 30/11 | Guilherme / Samuel | URGENTE: não postar sem ela ver; aguardando resposta |
 | 2026-11-30 | Dani pergunta se são dois conteúdos (carrossel dos produtos e vídeo de takes); quer trocar a capa/copy do vídeo; mandou legenda para os produtos | Guilherme | Aguardando resposta (visto às 17h) |
