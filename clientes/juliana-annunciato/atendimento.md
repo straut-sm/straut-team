@@ -33,6 +33,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (09:28, pedido do Guilherme): enviado à Dra. Ju o link do dia de produção de 03/12 (9 vídeos de dezembro como prioridade) · entregue, aguardando.
 - 2026-12-02 · Lari (09:25, ok do Guilherme): respondido à Dra. Ju que a equipe vai montar um roteiro extra com o tema dos produtos coreanos; pedido enviado à Copy · entregue.
 - 2026-12-01 · Lari (visto em 02/12, 9h): Dra. Ju (21:06) sugeriu mais um tema para quinta: produtos coreanos para o couro cabeludo, 'hot ou hype?' · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-12-01 · Lari (13:51, ok do Guilherme): respondido que as ideias dela foram anotadas e que vamos alinhar com a equipe para quinta e retornar · entregue.
