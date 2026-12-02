@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Guilherme (via Lari): CRM da Dra. é de SP: "CRM-SP 140.346" em legendas e artes. RQE 51.127 ainda sem confirmação dela.
 - 2026-12-02 · Guilherme (via Lari): o CRM 140.346 da Dra. Juliana é de São Paulo: "CRM-SP 140.346" nas legendas e artes. O RQE 51.127 ainda NÃO foi confirmado por ela (pergunta no grupo sem resposta); até confirmar, a assinatura só publica com o RQE validado. Registrado pelo Revisor.
 - 2026-12-02 · Guilherme (via Samuel): Lari pergunta à Dra. a UF do CRM 140.346 e confirma o RQE 51.127. Carrosséis 81b7ae35 (05/12) e 8a60a3d1 (08/12) prontos e revisados, esperando só a UF para subir.
 - 2026-12-02 · Revisor: carrossel 8a60a3d1 (08/12, "Cabelo no verão", 7 slides 1080×1350) conferido: texto igual ao do painel, sem promessa, sem pessoa identificável nem marca legível, objetos gerados por IA sem pessoa, texto ou resultado. Condição: slide 7 ainda com "CRM-[UF]"; não sobe sem a UF. Ajuste de legibilidade: assinatura pequena e com números antigos (oldstyle) nos slides 7 (8a60a3d1) e 9 (81b7ae35): subir para ~32 px e usar algarismos alinhados, porque CRM/RQE precisam ser lidos no celular. Opcional: o "leave-in com proteção" do slide 3 não diz proteção de quê (sol? calor?); Dra. confirma.
