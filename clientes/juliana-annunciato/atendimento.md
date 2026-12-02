@@ -33,6 +33,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-02 · Lari (visto 11h): Dra. Ju mandou áudio de 32s (10:42, não transcrito) e a Beatriz respondeu no grupo; combinaram gravar um vídeo antes de um procedimento às 9h de uma pessoa que tem voo e sai até 10:30; Beatriz propôs chegar 8h/8h30 · relatado ao Guilherme, nada enviado pela Lari.
 - 2026-12-02 · Lari (09:39, pedido do Guilherme): Revisor aprovou o roteiro extra (produtos coreanos); avisada a Dra. Ju de que está no link da produção de 03/12 · entregue, aguardando. Pendente antes de PUBLICAR: confirmar UF do CRM na legenda.
 - 2026-12-02 · Lari (09:28, pedido do Guilherme): enviado à Dra. Ju o link do dia de produção de 03/12 (9 vídeos de dezembro como prioridade) · entregue, aguardando.
 - 2026-12-02 · Lari (09:25, ok do Guilherme): respondido à Dra. Ju que a equipe vai montar um roteiro extra com o tema dos produtos coreanos; pedido enviado à Copy · entregue.
