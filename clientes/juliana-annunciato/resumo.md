@@ -11,7 +11,7 @@
 - **Formatos:** vídeos sentada no consultório (46 a 67 s), título no topo e legenda da fala. Meta: **16 posts/mês**.
 - **Tom:** direta, embasada, refinada sem distância, didática sem ser professoral. Abre com pergunta de paciente ou chamado direto; fecha com frase firme ou CTA de comentário.
 - **Nunca:** transformação milagrosa, sensacionalismo, tom poético ou sentimental, promessa de resultado, preço, antes e depois sensacionalista. Estatística só com fonte; detalhe técnico das tecnologias vai marcado para ela confirmar.
-- **Regras do setor:** CFM (`regras-do-setor/publicidade-medica.md`). CRM-SP 140.346 (confirmado pelo Guilherme em 2026-12-02) · RQE 51.127 (_a confirmar com a Dra. Ju_).
+- **Regras do setor:** CFM (`regras-do-setor/publicidade-medica.md`). CRM-SP 140.346 · RQE 51.127 (confirmados pelo Guilherme em 2026-12-02).
 
 ## Quem cuida (desde 2026-11-27)
 | O quê | Quem |

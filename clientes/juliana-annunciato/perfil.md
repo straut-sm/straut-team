@@ -9,7 +9,7 @@
 | Slug no painel | `juliana-annunciato` |
 | Especialidade / nicho | Dermatologia e tricologia |
 | Área da saúde? | Sim (médica, segue as regras do CFM) |
-| Registro profissional (CRM / RQE ou outro) | CRM-SP 140.346 (confirmado pelo Guilherme em 2026-12-02) · RQE 51.127 (_ainda sem confirmação da Dra. Ju_) |
+| Registro profissional (CRM / RQE ou outro) | CRM-SP 140.346 · RQE 51.127 (assinatura oficial confirmada pelo Guilherme em 2026-12-02) |
 | Cidade / região de atendimento | São Paulo (clínica de alto padrão) |
 | Instagram | [@drajulianadermato](https://www.instagram.com/drajulianadermato/) (cerca de 64,8 mil seguidores em nov/2026). Bio: "Dermatologista apaixonada por cabelos!" Destaques: ID, SPA e Liftera. |
 | Posts por mês (contrato) | 16 |
