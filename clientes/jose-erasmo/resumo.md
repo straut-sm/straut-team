@@ -11,7 +11,7 @@
 - **Tom:** humano, seguro, claro, acolhedor. Frases curtas, mostrar em vez de declarar. Sem emojis, sem travessão, sem hashtags, sem tom de aula, sem moral no fim.
 - **CTA que funciona:** "salva", "compartilha", "link na bio".
 - **Nunca:** sensacionalismo, exposição de pacientes, antes e depois, vida privada, autoajuda, memes, dancinhas, promessa de resultado, preço. Dado técnico vai marcado para ele confirmar. Relato de família só com autorização por escrito.
-- **Regras do setor:** CFM (`regras-do-setor/publicidade-medica.md`). CRM/RQE: _a preencher_.
+- **Regras do setor:** CFM (`regras-do-setor/publicidade-medica.md`). CRM-SP 102.971 (confirmado pelo Guilherme em 2026-12-02) · RQE: _ainda sem confirmação (não usar número)_.
 
 ## Quem cuida (desde 2026-11-27)
 | O quê | Quem |

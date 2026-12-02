@@ -9,7 +9,7 @@
 | Slug no painel | `jose-erasmo` |
 | Especialidade / nicho | Neurocirurgia de adultos e pediátrica |
 | Área da saúde? | Sim (médico, segue as regras do CFM) |
-| Registro profissional (CRM / RQE ou outro) | _a preencher_ |
+| Registro profissional (CRM / RQE ou outro) | CRM-SP 102.971 (confirmado pelo Guilherme em 2026-12-02) · RQE ainda não confirmado (não usar número) |
 | Cidade / região de atendimento | São Paulo |
 | Instagram | [@drjose.erasmo](https://www.instagram.com/drjose.erasmo/) (cerca de 1,2 mil seguidores em nov/2026) |
 | Site | drjoseerasmoneuro.com.br |
