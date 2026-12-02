@@ -32,6 +32,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (visto em 02/12, 9h): Dra. Ju (21:06) sugeriu mais um tema para quinta: produtos coreanos para o couro cabeludo, 'hot ou hype?' · relatado ao Guilherme com resposta sugerida, nada enviado.
 - 2026-12-01 · Lari (13:51, ok do Guilherme): respondido que as ideias dela foram anotadas e que vamos alinhar com a equipe para quinta e retornar · entregue.
 - 2026-12-01 · Lari (13:36, pedido do Guilherme): avisado que há conteúdo de Dezembro Laranja nos roteiros e pedida, de leve, a aprovação, com o link · entregue.
 - 2026-12-01 · Lari (13:31 a 13:34): Dra. Ju sugeriu protetor solar no Dezembro Laranja, quer filmar as pacientes colocando o pedido na caixinha e gostou do reels 2 para falar de cabelo, para gravar quinta · relatado ao Guilherme; sem resposta a esses pontos.

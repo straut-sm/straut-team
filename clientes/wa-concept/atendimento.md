@@ -39,6 +39,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-01 · Lari (visto em 02/12, 9h): Dani (19:04) respondeu 'Ok' e depois, citando o aviso de publicação, 'Eu não vi ainda o post' (provável que ainda não tenha aberto o Instagram/painel) · relatado ao Guilherme, nada enviado.
 - 2026-12-01 · Lari (19:03, pedido do Guilherme): avisada a Dani que o post dos produtos foi publicado (painel: Publicado às 18:59, carrossel de 2 imagens) · entregue.
 - 2026-12-01 · Lari (17:34, pedido do Guilherme): enviada à Dani a nova versão do post dos produtos (fundo rústico, conforme a orientação dela das 16:37), com o link da página, reforçando que é uma foto e não um carrossel · entregue, aguardando o ok. Ela também disse que não achou a imagem do fortalecedor (sem resposta específica).
 - 2026-12-01 · Lari (visto às 17h): Dani (16:37-16:38) viu o post de hoje e não gostou: prefere fundo rústico (mandou imagem de referência feita no chat), não céu/nuvem, combina mais com a estética WA; disse que não achou a imagem do fortalecedor · relatado ao Guilherme; comentário visual repassado à Manu; nada enviado à Dani.
