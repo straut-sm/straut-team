@@ -4,10 +4,11 @@ Uma linha por execução que **agiu** (as execuções "checado, nada a fazer" n�
 Formato: `AAAA-MM-DD HH:MM · Bot · Rotina · resultado em uma linha`. A entrada mais nova fica no topo.
 Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
-**Último `ate` das novidades (Samuel, R03):** `2026-12-01T16:00:26.876Z`
+**Último `ate` das novidades (Samuel, R03):** `2026-12-02T16:00:31.449Z`
 
 ---
 
+- 2026-12-02 13:00 · Samuel · R03 novidades · 14 novidades da Dra. Ju: carrossel 8a60a3d1 (08/12) avançado e arte pedida à Manu; 4 reels aprovados (7d46032f, 56fa252d, d5be27c2, adc77a5e) e o carrossel 6a94dd96 NÃO avançados porque estão na gravação de 03/12 (direção pedida à Manu, avançar depois); 6 ajustes (249cb10d, ecdd2ad5, 5ab69a79, 770b654d, 0a4394fb, 47b56b4f) enviados ao Copy → Revisor; 80bb61af (25/12) sem formato planejado; nenhuma capa a pedir.
 - 2026-12-02 10:02 · Analista · R09 recordes · 1 recorde nos últimos 7 dias: WA Concept (Reels 27/11, 977 visualizações — maior em 90 dias e +65,4% sobre a média de 30 dias), avisado à Lari e registrado em clientes/wa-concept/desempenho.md. Dr. José sem recorde; Straut com 1 post (sem Lari); Dra. Juliana e Dra. Caroline aguardando sincronização.
 - 2026-12-02 07:02 · Analista · R19 · sincronizados 3 perfis (WA Concept: 16 posts, 44 dias de seguidores até 30/11=26.742; Dr. José: 16 posts, 21 dias até 30/11=1.261; Straut: 1 post + motivo do top 1 gravado, 2 dias até 30/11=178), 0 divergências no GET; arquivo para WA feed/reels e José feed/reels, transcrição conferida para Straut feed/reels e seguidores de todos; Dra. Juliana e Dra. Caroline puladas (sem Instagram no mLabs).
 - 2026-12-01 13:00 · Samuel · R03 novidades · nada novo das clientes; roteiro aprovado "O celular e o seu pescoço" (Dr. José, 18/01, f1bda2d7) avançado para reels e direção pedida à Manu; nenhuma capa a pedir (os 16 reels sem capa já estão publicados); 48 itens aguardando aprovação há mais de 48h.
