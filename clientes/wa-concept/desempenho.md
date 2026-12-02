@@ -18,6 +18,7 @@ Visualizações só são medidas em reels (foto e carrossel vêm zeradas). "1,5x
 
 | Data | Post | Métrica | Valor |
 |---|---|---|---|
+| 27/11 | [Reels agenda cheia](https://www.instagram.com/reel/DgQss0qhrNP/) | Maior visualização em 90 dias; 1,5x média 30d reels (avisado à Lari em 02/12) | 977 |
 | 16/10 | [Carrossel 15 anos](https://www.instagram.com/p/Dek9xYplYDQ/) | Maior alcance em 90 dias (não avisado) | 995 |
 | 09/11 | [Reels volume e proporção](https://www.instagram.com/reel/DfiUxfWppkt/) | Maior visualização em 90 dias; 1,5x (não avisado) | 749 |
 | 03/11 | [Reels congresso InterLash](https://www.instagram.com/reel/DfS9rk_J4rk/) | Visualizações 1,5x (não avisado) | 745 |
