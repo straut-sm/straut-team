@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-02 · Revisor: versão final da capa e7e160cb (gravada 16:56, texto de y≈1082 a 1420, ~80 px de folga no 1:1) aprovada; vale sobre a observação anterior de folga apertada. Aprendizado: antes de avaliar uma arte, conferir a hora de gravação do arquivo, porque o Designer reexporta em sequência.
 - 2026-12-02 · Revisor: capa e7e160cb reexportada (rótulo 40 px, medium, degradê mais escuro) aprovada. Observação aceita: no recorte 1:1 o título fica a ~25 px da borda de baixo e o topo da cabeça corta; no 4:5 e no 3:4 do grid está folgado.
 - 2026-12-02 · Revisor: capa do reels e7e160cb ("Sinais de tumor cerebral na criança...", 1080×1920) conferida: texto igual ao aprovado, sem criança, exame, marca ou IA, quadro real do vídeo, dentro da área segura. Ajuste: o rótulo pequeno "TUMOR CEREBRAL NA CRIANÇA" é fino e passa sobre a camisa branca e o dedo, perdendo contraste ("NA CRIANÇA"). Pendências do bloco, fora da capa: CRM-SP e RQE do Dr. na legenda ou no vídeo, e a confirmação do dado HeadSmart pelo Dr.
 - 2026-12-02 · Guilherme (via Samuel): os reels de dezembro (02 a 28/12) foram gravados em 20/11; falta editar e subir os vídeos. Datas mantidas.
