@@ -6,15 +6,15 @@
 ## Decisões do Guilherme
 | Item | Valor |
 |---|---|
-| Vai anunciar? | FALTA |
-| Plataformas | FALTA (Google · Meta) |
-| Quem paga a verba | FALTA (recomendado: cartão da cliente) |
-| Verba mensal | FALTA |
+| Vai anunciar? | Sim (decisão de 2026-12-01) |
+| Plataformas | Google (rede de Pesquisa). Meta: não decidido |
+| Quem paga a verba | Straut (cartão cadastrado pelo Guilherme) |
+| Verba mensal | R$ 200 para começar (decisão de 2026-12-01) |
 | Limite de gastos configurado na conta | FALTA |
-| Objetivo principal | FALTA (conversas no WhatsApp · ligações · seguidores · alcance) |
+| Objetivo principal | Contato por WhatsApp. Conversão = clique no botão de WhatsApp da landing page |
 | Custo-alvo por resultado / por agendamento | FALTA |
-| Região (endereço + raio) | FALTA |
-| Para onde vão as conversas e quem atende | FALTA |
+| Região (endereço + raio) | Somente Grande São Paulo. Foco em médicos |
+| Para onde vão as conversas e quem atende | WhatsApp, atendido pelo comercial da Straut |
 | Como saberemos os agendamentos | FALTA |
 | Fase atual | 0 (setup) |
 
@@ -41,6 +41,8 @@
 ## Status do setup
 Checklist completo em `integracoes/trafego-setup.md`. Registre aqui o que foi concluído.
 Formato: `AAAA-MM-DD · item · quem fez`.
+2026-12-01 · Decisões iniciais (verba, região, público, atendimento, conversão) registradas · Tráfego, com o Guilherme
+2026-12-01 · Landing page no ar (strautmarketing.com), sem nenhuma tag do Google ainda · Tráfego
 
 ## Campanhas ativas
 | Plataforma | Campanha | Objetivo | Verba/dia | Desde | Situação |
@@ -48,3 +50,4 @@ Formato: `AAAA-MM-DD · item · quem fez`.
 
 ## Aprendizados
 Formato: `AAAA-MM-DD · aprendizado (com o dado que o sustenta)`.
+
