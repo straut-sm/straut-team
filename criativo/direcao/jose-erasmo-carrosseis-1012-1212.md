@@ -63,3 +63,7 @@ Fluxo: Design → Manu (visual) → Revisor → painel (`X-Bot: design`), na ord
 Visual dos 2 aprovado (HTML do Design, 10 PNGs em 1080 × 1350, conferidos). Sem ícones, listas sem
 vírgulas e aspas curvas: ok. Ajuste pedido: slide 5 do 12/12 com o recorte mais alto, para a touca
 aparecer inteira (sem nova revisão minha). Segue para o Revisor e depois para o painel.
+- 2026-12-03, ajustes do slide 5: no 12/12, foto com 820 px de altura (touca, sorriso e ombros
+  inteiros). No 10/12, o Revisor barrou a placa "Neurocirurgia" (sem RQE) e o logo do Sabará da
+  IMG_3194. O desfoque ficou como uma mancha cinza, então troquei pela reserva 6EE59102 (retrato de
+  terno). **Para a próxima vez:** foto com placa de especialidade ou logo de hospital não serve para a arte.
