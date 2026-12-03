@@ -33,6 +33,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-03 · Lari (visto às 9h): Guilherme avisou no grupo (08:33) que a equipe chegou para a produção; Dra. Ju (08:39) disse que a Paty e a Letícia vão receber a equipe · só informativo, nada enviado.
 - 2026-12-02 · Lari (18:53, pedido do Samuel com ok do Guilherme): avisada a Dra. Ju de que os 2 reels extras (09/12 produtos coreanos; 23/12 CoolFase com paciente) estão no painel para aprovar, com o link da página · entregue, aguardando. Obs.: o painel mostra mais 2 roteiros dela aguardando (28/12 e 31/12), não citados.
 - 2026-12-02 · Lari: Guilherme apagou do grupo a pergunta das 14:46 (UF do CRM/RQE), pois a equipe já tinha os dados. Nada pendente com a Dra. sobre isso.
 - 2026-12-02 · Lari: Guilherme confirmou que o RQE 51.127 está correto (assinatura: CRM-SP 140.346 · RQE 51.127); Samuel, Revisor e Copy avisados. Pergunta feita à Dra. no grupo (14:46) fica sem efeito se ela não responder.
