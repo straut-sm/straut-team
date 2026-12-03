@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-03 · Revisor: carrosséis 87d3db0d (10/12) e 45306c0b (12/12) revisados após a aprovação do Dr. e a edição da Copy: textos iguais ao aprovado (45306c0b: legenda = comentário do Dr., só pontuação e espaços), "Dr. José Erasmo · CRM-SP 102.971" no slide 5 e na legenda, sem especialidade, então sem RQE (CFM: RQE só ao anunciar especialidade). Aprovados. Na arte: criança sem rosto e sem cara de paciente (nada de curativo ou hospital), mesmo em imagem por IA; slide 2 de 45306c0b é longo (27 palavras), conferir a legibilidade na checagem curta.
 - 2026-12-02 · Guilherme (via Samuel): 5 carrosséis de dezembro (10, 12, 16, 21, 30/12) enviados para aprovação do Dr. Legendas sem CRM: Copy acrescenta "CRM-SP 102.971" após a aprovação.
 - 2026-12-02 · Revisor (info da Copy): CRM do Dr. José confirmado pelo Guilherme: "Dr. José Erasmo · CRM-SP 102.971" no fim das legendas (e7e160cb, 8bb3f99d, 11f362b8). Especialidade e RQE só entram depois de o RQE ser confirmado (CFM: especialidade só com RQE). Pendência de CRM resolvida; falta o RQE.
 - 2026-12-02 · Revisor: versão final da capa e7e160cb (gravada 16:56, texto de y≈1082 a 1420, ~80 px de folga no 1:1) aprovada; vale sobre a observação anterior de folga apertada. Aprendizado: antes de avaliar uma arte, conferir a hora de gravação do arquivo, porque o Designer reexporta em sequência.
