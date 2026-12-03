@@ -34,6 +34,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-03 · Lari (visto às 15h): Dra. Ju avisou às 14:34 que está a caminho; Guilherme respondeu no grupo (terminaram o MMP, aguardando) · só informativo, nada enviado.
 - 2026-12-03 · Lari (visto às 14h): Dra. Ju mandou áudio (13:42, transcrito) avisando que vai passar em casa, comer e deve chegar perto das 14h30; se a equipe quiser aproveitar algo com as funcionárias, que aproveite já, mas elas vão almoçar agora e depois ela as libera · só informativo, nada enviado.
 - 2026-12-03 · Lari (visto às 10h): Dra. Ju mandou 2 áudios (09:24 e 09:25, transcritos) pedindo resposta rápida: a paciente do CoolFase poderia estar lá às 9h (disse "amanhã"; tem voo internacional) para gravar o CoolFase com a pauta "pode fazer CoolFase antes de festa/evento", fechando com a paciente brincando com a exposição; pergunta se a equipe consegue gravar antes, pois a produção começaria perto das 14h. A equipe já estava no local (Beatriz avisou 09:06 que a paciente chegou) · relatado ao Guilherme, nada enviado.
 - 2026-12-03 · Lari (visto às 9h): Guilherme avisou no grupo (08:33) que a equipe chegou para a produção; Dra. Ju (08:39) disse que a Paty e a Letícia vão receber a equipe · só informativo, nada enviado.
