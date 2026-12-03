@@ -27,12 +27,14 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 | 2026-11-27 | Aprovação dos roteiros de dezembro (produção de 03/12 confirmada por ela em 27/11) | Cliente (Dra. Ju) | Aguardando aprovação (lembrado em 01/12) |
 | 2026-12-01 | Ideias dela: protetor solar no Dezembro Laranja; filmar pacientes colocando o pedido na caixinha; reels 2 para falar de cabelo, gravar quinta (03/12) | Guilherme (alinhar e retornar) | Respondido em 01/12 que vamos alinhar com a equipe para quinta; retorno prometido, pendente |
 | 2026-12-02 | Tema extra: produtos coreanos para o couro cabeludo, 'hot ou hype?' | Copy (roteiro como conteúdo extra) | Roteiro feito e aprovado pelo Revisor; cliente avisada em 02/12 (09:39). Falta confirmar CRM/UF antes de publicar |
+| 2026-12-03 | Áudios: gravar CoolFase com a paciente às 9h, antes da produção das 14h (pauta antes de festa/evento) | Guilherme (equipe no local) | Pediu resposta rápida; sem resposta no grupo até 10h |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-03 · Lari (visto às 10h): Dra. Ju mandou 2 áudios (09:24 e 09:25, transcritos) pedindo resposta rápida: a paciente do CoolFase poderia estar lá às 9h (disse "amanhã"; tem voo internacional) para gravar o CoolFase com a pauta "pode fazer CoolFase antes de festa/evento", fechando com a paciente brincando com a exposição; pergunta se a equipe consegue gravar antes, pois a produção começaria perto das 14h. A equipe já estava no local (Beatriz avisou 09:06 que a paciente chegou) · relatado ao Guilherme, nada enviado.
 - 2026-12-03 · Lari (visto às 9h): Guilherme avisou no grupo (08:33) que a equipe chegou para a produção; Dra. Ju (08:39) disse que a Paty e a Letícia vão receber a equipe · só informativo, nada enviado.
 - 2026-12-02 · Lari (18:53, pedido do Samuel com ok do Guilherme): avisada a Dra. Ju de que os 2 reels extras (09/12 produtos coreanos; 23/12 CoolFase com paciente) estão no painel para aprovar, com o link da página · entregue, aguardando. Obs.: o painel mostra mais 2 roteiros dela aguardando (28/12 e 31/12), não citados.
 - 2026-12-02 · Lari: Guilherme apagou do grupo a pergunta das 14:46 (UF do CRM/RQE), pois a equipe já tinha os dados. Nada pendente com a Dra. sobre isso.
