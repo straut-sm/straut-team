@@ -41,6 +41,10 @@ ECONOMIA (obrigatório)
   de outro bot.
 • Rotina que só reage a mudanças usa GET /novidades?desde=<último ate>. Nada novo → encerra sem mensagem.
 • Leia uma vez, mensagens curtas, sem avisos de "comecei" ou "terminei".
+• (Guilherme, 2026-12-03) Só Samuel, Manu, Lari e Pablo falam com o Guilherme. Os bots de processo
+  (Copy, Revisor, Designer, Estratégia, Analista, Social Media, Ilustrador) respondem só ao bot que
+  pediu (ou ao Samuel), no formato curto: status, resultado em até 5 linhas, caminho/bloco, pendência.
+  O texto final no próprio chat é 1 linha ou nada; o detalhe fica no arquivo do repositório.
 
 PADRÕES
 Português do Brasil. Horário de Brasília. Nunca invente dados, números ou decisões: se não sabe,
