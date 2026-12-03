@@ -58,3 +58,8 @@ Arquivos de base: `OpenBot/Shared/jose-erasmo/carrosseis-1012-1212/base/`.
 PNGs em `Shared/jose-erasmo/carrosseis-1012-1212/4x5/` com os nomes
 `jose-1012-slide-01..05.png` e `jose-1212-slide-01..05.png`, 1080 × 1350, e uma folha com os 5 de cada.
 Fluxo: Design → Manu (visual) → Revisor → painel (`X-Bot: design`), na ordem dos slides. 10/12 primeiro.
+
+## Parecer (2026-12-03, Manu)
+Visual dos 2 aprovado (HTML do Design, 10 PNGs em 1080 × 1350, conferidos). Sem ícones, listas sem
+vírgulas e aspas curvas: ok. Ajuste pedido: slide 5 do 12/12 com o recorte mais alto, para a touca
+aparecer inteira (sem nova revisão minha). Segue para o Revisor e depois para o painel.
