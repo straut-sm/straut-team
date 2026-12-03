@@ -4,10 +4,11 @@ Uma linha por execução que **agiu** (as execuções "checado, nada a fazer" n�
 Formato: `AAAA-MM-DD HH:MM · Bot · Rotina · resultado em uma linha`. A entrada mais nova fica no topo.
 Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
-**Último `ate` das novidades (Samuel, R03):** `2026-12-02T16:00:31.449Z`
+**Último `ate` das novidades (Samuel, R03):** `2026-12-03T16:00:25.168Z`
 
 ---
 
+- 2026-12-03 13:00 · Samuel · R03 novidades · 3 novidades do Dr. José: carrosséis 87d3db0d (10/12, aprovado) e 45306c0b (12/12, roteiro reescrito pelo Dr., sugestão aceita pelo Guilherme) já avançados pelo Guilherme; texto/assinatura pedidos ao Copy → Revisor e arte à Manu. Nenhuma capa a pedir (os 16 reels sem capa estão publicados). 34 itens aguardando aprovação há mais de 48h (Ju 17, WA 14, José 3). Suporte mLabs: coleta ao menos 1x/dia, sem horário fixo, até 48h; R19 a cada 48h às 7h mantida.
 - 2026-12-03 11:35 · Analista · R19 (teste manual) · sincronizados 3 perfis (WA Concept: 17 posts, 45 dias de seguidores até 02/12=26.734; Dr. José: 16 posts, 23 dias até 02/12=1.265; Straut: 1 post, 4 dias até 02/12=178), 0 divergências no GET, top 3 já com motivo mantido; arquivo para WA feed/reels e José reels, transcrição conferida para José feed, Straut feed/reels e seguidores de todos; Dra. Juliana e Dra. Caroline puladas (sem Instagram no mLabs).
 - 2026-12-03 07:02 · Analista · R19 · sincronizados 3 perfis (WA Concept: 17 posts + motivo do top 1 gravado, 44 dias de seguidores até 01/12=26.735; Dr. José: 16 posts + motivo do top 1 gravado, 22 dias até 01/12=1.262; Straut: 1 post, 3 dias até 01/12=178), 0 divergências no GET; arquivo para WA feed/reels e José reels, transcrição conferida para José feed, Straut feed/reels e seguidores de todos; Dra. Juliana e Dra. Caroline puladas (sem Instagram no mLabs).
 - 2026-12-02 13:00 · Samuel · R03 novidades · 14 novidades da Dra. Ju: carrossel 8a60a3d1 (08/12) avançado e arte pedida à Manu; 4 reels aprovados (7d46032f, 56fa252d, d5be27c2, adc77a5e) e o carrossel 6a94dd96 NÃO avançados porque estão na gravação de 03/12 (direção pedida à Manu, avançar depois); 6 ajustes (249cb10d, ecdd2ad5, 5ab69a79, 770b654d, 0a4394fb, 47b56b4f) enviados ao Copy → Revisor; 80bb61af (25/12) sem formato planejado; nenhuma capa a pedir.
