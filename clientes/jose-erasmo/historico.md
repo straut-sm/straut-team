@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-03 · Revisor: slide 5 de 87d3db0d trocado pela Manu (foto reserva do Dr. de terno, fundo escuro, sem placa nem logo; texto e assinatura iguais; 1080×1350) aprovado. Vale sobre a versão com a placa desfocada.
 - 2026-12-03 · Revisor: slide 5 de 87d3db0d refeito (placa com nome, especialidade e logo do Sabará desfocada, ilegível; texto e assinatura iguais; 1080×1350) aprovado. Artes dos carrosséis 10/12 e 12/12 liberadas para subir.
 - 2026-12-03 · Revisor: artes 4x5 dos carrosséis 87d3db0d (10/12) e 45306c0b (12/12) conferidas (texto igual ao roteiro, 1080×1350, ordem certa, corpo 40 px). 45306c0b aprovado. 87d3db0d: slide 5 volta, porque a foto do Dr. mostra a placa da porta com "Neurocirurgia" (especialidade sem RQE confirmado) e a marca do Sabará. Aprendizado: em foto do Dr. no hospital, conferir placas, crachás e logos: especialidade escrita na imagem conta como anúncio de especialidade.
 - 2026-12-03 · Revisor: carrosséis 87d3db0d (10/12) e 45306c0b (12/12) revisados após a aprovação do Dr. e a edição da Copy: textos iguais ao aprovado (45306c0b: legenda = comentário do Dr., só pontuação e espaços), "Dr. José Erasmo · CRM-SP 102.971" no slide 5 e na legenda, sem especialidade, então sem RQE (CFM: RQE só ao anunciar especialidade). Aprovados. Na arte: criança sem rosto e sem cara de paciente (nada de curativo ou hospital), mesmo em imagem por IA; slide 2 de 45306c0b é longo (27 palavras), conferir a legibilidade na checagem curta.
