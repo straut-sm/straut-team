@@ -81,11 +81,8 @@ Prevenção e utilidade (pilar de ~15%): nenhum post identificado no período.
 3. [26/09, foto conversa antes do tratamento](https://www.instagram.com/p/Ddw7ibsT6um/): 380, 0 salvamentos e compartilhamentos. Frase institucional.
 
 ## Queda de alcance em novembro (alerta)
-- 01 a 27/11: 386 (8 posts) contra 722 em 01 a 27/10 (8 posts): -46,5%.
-- Não é só efeito de picos: sem os dois maiores de outubro (1.200 e 1.098), outubro fica em 579 e a queda é de 33%. Nenhum post de novembro passou de 531.
-- Não é volume (8 e 8 posts). Posts novos não explicam: sem 23 e 24/11, novembro fica em 408.
-- Também caiu dentro dos reels: 408 (7) contra 663 (5). Compartilhamentos: 14 contra 25.
-- Duas últimas semanas (13 a 24/11, 5 posts): 395, 36% abaixo da média de 90 dias.
+- **Revisão pós-fechamento (2026-12-03, mLabs):** novembro fechou com 10 posts e alcance de 4.483 (média 448,3/post) contra 7.092 (média 709,2/post) em outubro: **-36,8%**. Sem os dois picos de outubro (1.200 em 10/10 e 1.098 em 18/10), a média dos outros 8 posts de outubro foi 599,3 — a queda cai para **-25,2%** (abaixo do limiar de 30%). Nas duas últimas semanas (17 a 26/11, 5 posts maduros), a média ficou em 447,0 (e 462,0 incluindo 30/11 em maturação), mantendo atenção sem nova deterioração.
+- Leitura preliminar (01 a 27/11, em 26/11): 386 (8 posts) contra 722 em 01 a 27/10 (8 posts).
 - Indício, não causa comprovada: novembro não teve post pessoal e teve aberturas institucionais; a legenda de 20/10 foi repetida em 11/11 (463 e 415). **A causa não está nos dados.** Faltam alcance de não seguidores, retenção, horário e origem do alcance.
 - A conferir: o painel marca "Dor na lombar" (14/11) como publicado, mas não há métrica desse post.
 
@@ -120,5 +117,6 @@ Prevenção e utilidade (pilar de ~15%): nenhum post identificado no período.
 ## Relatórios
 Veja a pasta `relatorios/`. O Instagram está conectado no mLabs.
 
-## Relatório de novembro/2026 (relatorios/2026-11.md, mLabs e painel, 01 a 30/11)
-- 9 posts (8 reels, 1 carrossel); alcance 3.888 (out: 7.092); visualizações de reels 4.883 (out: 6.376); salvamentos 6; compartilhamentos 16.
+## Relatório de novembro/2026 (relatorios/2026-11.md, mLabs em 2026-12-03, 01 a 30/11)
+- 10 posts (9 reels, 1 carrossel); alcance 4.483, média 448,3/post (out: 7.092 / 709,2); visualizações de reels 5.669, média 629,9 (out: 6.376 / 910,9); engajamento 531 interações (11,84%); salvamentos 8; compartilhamentos 18; seguidores 1.261 em 30/11 (+87 desde 10/11).
+- Regra de maturação (2026-12-03): posts com menos de 7 dias ficam fora da média, estrela e top 3 (reel de 30/11 fora do Top 3).

@@ -20,8 +20,9 @@ trabalho repetido.)
      motivo (1 a 2 frases: formato, tema, gancho, horário) e mande de novo só esses posts com `motivo`.
      Motivo escrito pela Straut nunca é trocado.
    - Sem posts novos e sem mudança de seguidores: grave mesmo assim (marca a sincronização), sem mensagem.
-2. **Relatório mensal** (dia 1, sobre o mês anterior) para cada cliente, no formato de
+2. **Relatório mensal** (**dia 8**, sobre o mês anterior) para cada cliente, no formato de
    [`modelos/relatorio-mensal.md`](../modelos/relatorio-mensal.md):
+   - **Regra de maturação (desde 2026-12-03):** post com **menos de 7 dias** de publicação é considerado **"em maturação"** e **não entra** na média do mês, na estrela nem no top 3 (nos relatórios e em `desempenho.md`). Por isso o relatório mensal sai no dia 8.
    - Seguidores (crescimento), alcance, visualizações, engajamento, salvamentos, compartilhamentos.
    - Top 3 e piores 3 conteúdos, com o porquê (formato, tema, gancho, horário).
    - Comparação com o mês anterior.
@@ -52,7 +53,7 @@ trabalho repetido.)
 ## Rotinas
 - **Segunda a sexta, 9h:** sincronizar o painel com o mLabs (item 1).
 - **Quarta, 10h:** recordes.
-- **Dia 1, 9h:** relatório mensal.
+- **Dia 8, 9h:** relatório mensal (após os 7 dias de maturação dos últimos posts do mês).
 
 ## Ferramentas
 - **mLabs** (só leitura): métricas das clientes, posts publicados, crescimento de seguidores,
@@ -68,4 +69,4 @@ trabalho repetido.)
 - Inventar ou arredondar números de forma enganosa. Sempre informe a fonte (mLabs) e o período.
 - Mandar mensagem para a cliente (a Lari faz isso).
 - Chamar de recorde algo que não atende ao critério acima.
-- Colar relatório inteiro na conversa: mande o caminho do arquivo.
+- Incluir post com menos de 7 dias ("em maturação") na média do mês, na estrela ou no top 3 (nos relatórios e fichas).
