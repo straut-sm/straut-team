@@ -7,7 +7,6 @@ Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
-| 2026-12-04 | Aprovação da lista de gravação da produção de 05/12 (link enviado 11:04) | Cliente (Dani) | Aguardando aprovação hoje |
 | Avisos | 3 | 1 | 2026-11-30 |
 | Sugestão: reels viral | 1 | 0 | |
 | Sugestão: stories da semana | 1 | 1 | 2026-11-30 |
@@ -24,6 +23,8 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
+| 2026-12-04 | Produção de 05/12: Dani (11:29, áudio) aceita a Letícia Franquis no lugar da Bia se o Gui garantir a qualidade; pede que a Letícia siga o padrão dos outros anos (vídeos de Natal e Ano Novo nos destaques arquivados do perfil do estúdio, mesma música e formato). Lista de gravação ainda sem aprovação | Guilherme (responder e orientar a Letícia) | Sem resposta da straut até 13h |
+| 2026-12-04 | Aprovação da lista de gravação da produção de 05/12 (link enviado 11:04) | Cliente (Dani) | Aguardando aprovação hoje |
 | 2026-12-02 | Recorde R09 (Analista): reels de 27/11 com 977 visualizações (634 de alcance), maior dos últimos 90 dias e 65,4% acima da média de 30 dias | Guilherme | Aguardando ok do Guilherme para avisar a Dani; nada enviado |
 | 2026-12-01 | Post dos produtos: nova versão enviada 17:34; Dani (18:38) disse que hoje ficaria tarde para postar; Guilherme respondeu às 18:43 (tirou o produto de cílios da 1ª imagem, posta agora) e mandou foto | Guilherme | Aguardando aprovação/resposta da Dani; vídeo de 02/12 ainda a mostrar |
 | 2026-11-30 | Dani quer ver os 2 conteúdos (carrossel dos produtos e vídeo com takes) antes de postar; o carrossel tinha sido informado para 30/11 | Guilherme / Samuel | URGENTE: não postar sem ela ver; aguardando resposta |
@@ -41,7 +42,8 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
-- 2026-12-04 · Lari (11:04, pedido do Guilherme via Samuel): enviado à Dani o link da produção de 05/12 (7 itens: 5 reels e 2 fotos, de 09 a 31/12) pedindo conferir e aprovar hoje; enviado logo após as mensagens do Guilherme (10:59 a 11:01) sobre a produção e a Leticia Franquis na cobertura · entregue, aguardando.
+- 2026-12-04 · Lari (visto às 13h): Dani mandou áudio às 11:29 (transcrito) respondendo ao Guilherme: tudo bem a Letícia ir no lugar da Bia se o Gui garantir que os conteúdos fiquem bons (no ano passado outra agência mandou outra pessoa e não gostou); pede que a Letícia siga os vídeos de Natal e Ano Novo dos outros anos (destaques arquivados do perfil do estúdio; mesma linha, música escolhida, "marca registrada") · relatado ao Guilherme com resposta sugerida, nada enviado. Não falou da lista de gravação.
+- 2026-12-04 · Lari (11:04, pedido do Guilherme via Samuel): enviado à Dani o link da produção de 05/12 (texto enviado: 6 itens, 4 reels e 2 fotos, de 09 a 31/12) pedindo conferir e aprovar hoje; enviado logo após as mensagens do Guilherme (10:59 a 11:01) sobre a produção e a Leticia Franquis na cobertura · entregue, aguardando.
 - 2026-12-01 · Lari (visto em 02/12, 9h): Dani (19:04) respondeu 'Ok' e depois, citando o aviso de publicação, 'Eu não vi ainda o post' (provável que ainda não tenha aberto o Instagram/painel) · relatado ao Guilherme, nada enviado.
 - 2026-12-01 · Lari (19:03, pedido do Guilherme): avisada a Dani que o post dos produtos foi publicado (painel: Publicado às 18:59, carrossel de 2 imagens) · entregue.
 - 2026-12-01 · Lari (17:34, pedido do Guilherme): enviada à Dani a nova versão do post dos produtos (fundo rústico, conforme a orientação dela das 16:37), com o link da página, reforçando que é uma foto e não um carrossel · entregue, aguardando o ok. Ela também disse que não achou a imagem do fortalecedor (sem resposta específica).
