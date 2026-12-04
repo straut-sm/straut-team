@@ -28,6 +28,7 @@ Verde e bege predominam, nesta proporção:
 | Kit de marca | _a preencher_ |
 | Modelo de carrossel | _a preencher_ |
 | Modelo de capa de reels | _a preencher_ |
+| Arquivo-mestre do Canva (Design, 2026-12-04) | "WA CONCEPT - capas e carrosséis." (DAHQx66ZmmM): capas 1080×1920 nas pág. 1-12, carrosséis 1080×1440 a partir da pág. 13. Fonte principal fontRef YAFdJgul-2U, fonte de texto YAHMLUINeco. Para foto 4:5: copiar uma página e redimensionar para 1080×1350 (ex.: post 05/12, DAHcyBdHfJk) |
 
 ## Estilo
 - **Sensação geral:** estética limpa e minimalista. Vídeos nítidos, com cortes sincronizados com a batida.
