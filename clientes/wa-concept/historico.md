@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · Quem: o quê (e por quê)`. A entrada mais nova fica no 
 
 ---
 
+- 2026-12-04 · Revisor: ajustes de e9ec2213 (lash lifting, molde no lugar de curvatura) aprovados e f3740c42 (texto da Dani) com 2 trocas na legenda. Aprendizados: (1) no lash lifting, quem dá o formato é o molde; "curvatura" fica para extensão; (2) legenda é lida sem o vídeo: não abrir com pronome ("ela") nem deixar "o seu" ambíguo entre a cliente e o fio.
 - 2026-12-02 · Guilherme (via Samuel): reels 4afefb52 'Um estúdio para o olhar e para os lábios' passou de 02/12 para 13/01 (dezembro fica com 14 = meta 12 + 2 extras); reels f12955dd 'O que significa o Wa' passou de 04/12 para 14/12 e entrou na gravação de 05/12 (2º da lista).
 - 2026-12-01 · Guilherme: post dos produtos (6702c48d) publicado por ele; no painel virou carrossel (3 imagens) e está marcado como publicado (18:59). Tarefa encerrada.
 - 2026-12-01 · Guilherme: a Dani aprovou a imagem rústica do post dos produtos (6702c48d). Ele trocou manualmente no painel pela wa-rustico-4x5-v3.png (1080x1350). Status no painel segue aguardando aprovação; agendar só com o ok dele.
