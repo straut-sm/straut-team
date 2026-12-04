@@ -5,6 +5,8 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-12-04 · **Post de foto sem Designer nem Revisor** (Guilherme, para reduzir retrabalho): em post de foto, a Manu decide se vai só a foto ou design, com preferência para só a foto; sendo só foto, a própria Manu sobe no painel (POST /blocos/:id/midias, X-Bot: manu), sem passar pelo Designer nem pelo Revisor.
+- 2026-12-04 · **WA 1ffcea63 "Manutenção antes das festas"** (Guilherme): arte com frase recusada; vai só a foto (Tezza-7000), título só na legenda. Opções 6301 e 7921 oferecidas à Dani. Se ela aprovar até 18h de 04/12, o post muda para 04/12 e é agendado às 19h (autorizado); senão fica em 05/12.
 - 2026-12-04 · **Calendário: posts distribuídos por semana** (Guilherme): a meta do mês é dividida pelas semanas do mês (16 posts = ~4 por semana; 12 = ~3 por semana), para um espaçamento equilibrado. Vale a partir das próximas pautas (Estratégia avisada; nada muda agora).
 - 2026-12-04 · **Demandas da semana (seg 9h)** (Guilherme): rotina do Samuel levanta os posts da semana de todas as clientes e o que falta (roteiro, aprovação, vídeo, capa, arte, legenda, agendamento, gravações), grava em gestao/semanal/demandas-AAAA-MM-DD.md e a Lari envia no grupo STRAUT OPERACIONAL.
 - 2026-12-04 · **R19 da Analista em seg, qua e sex às 7h** (Guilherme), no lugar do intervalo de 48h. A partir de 07/12 ela também coleta os dados da nova tabela de visualizações do painel (rota ou campo a documentar em integracoes/api-dos-bots.md; enquanto isso, envia visualizacoes no PUT de métricas).
