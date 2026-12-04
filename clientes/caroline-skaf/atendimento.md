@@ -24,13 +24,15 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
-| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (falta quando volta a atender); gravação (perguntado se pode na semana de 07/12; ela citou 21/12 ou semana anterior). Roteiros só depois de confirmado que está tudo certo | Cliente (Dra. Carol) | Aguardando resposta; cobrada em 02/12 (10:09) só sobre dia/horário da produção |
+| 2026-12-04 | URGENTE (CFM / post no Instagram): post de procedimento antes/depois das férias cita "dermatologista"; ela não tem RQE em dermatologia e pediu "dermatologia" ou outro termo | Guilherme | Aguardando orientação do Guilherme para responder e corrigir post/cadastro |
+| 2026-11-27 | Perguntas antes dos roteiros: CRM 117545-SP ok; clínica fecha dia 19 (já voltou a atender); gravação (21/12 ou semana anterior) e roteiros de dezembro sem retorno por correria | Cliente (Dra. Carol) | Em aberto; em 04/12 disse que voltou a atender, mas não conseguiu ver nada ainda |
 
 ## Preferências percebidas
 - _—_
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-04 · Lari (visto às 9h): Dra. Carol respondeu às 08:10 que já voltou a atender e mandou áudio às 08:12 (transcrito): semana corrida, não conseguiu ver os roteiros nem o dia de produção ainda; apontou que no Instagram, no post sobre procedimento antes ou depois das férias, consta "dermatologista", mas ela não tem título de especialista e pediu para usar "dermatologia" ou outro nome · relatado ao Guilherme como URGENTE, nada enviado.
 - 2026-12-02 · Lari (18:53, pedido do Samuel com ok do Guilherme): avisada a Dra. Carol de que os 15 roteiros de dezembro (04 a 30/12) estão no painel; pedida a aprovação começando por 04, 07 e 08/12, com o link da página · entregue, aguardando.
 - 2026-12-02 · Lari (14:47, pedido do Samuel com ok do Guilherme): avisada a Dra. Carol de que o roteiro do carrossel Dezembro Laranja (bloco aa88e559, post de 05/12) está no painel; pedida a aprovação até quinta 03/12, com o link do bloco · entregue, aguardando.
 - 2026-12-02 · Lari (10:09, pedido do Guilherme via Samuel): cobrado da Dra. Carol o dia e o horário da produção de conteúdo (ela citou 21/12 ou a semana anterior) · entregue, aguardando. Quando responder, passar a data ao Samuel (ele cria o dia no painel).
