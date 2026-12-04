@@ -32,3 +32,5 @@
   alto, ponta da pinça no terço de baixo) e base-7921 (olho perto do centro, sobrancelha inteira).
 - Regra nova (Guilherme, 04/12, via Samuel): post de foto que vai só com a foto não passa pelo
   Designer nem pelo Revisor; a Manu sobe no painel (POST /blocos/:id/midias, X-Bot: manu).
+- 04/12 15h01: a Dani escolheu a Tezza-6301. A Manu subiu base-6301-1080x1350.jpg (só foto, sem texto) no
+  bloco; 1 imagem no bloco, status aguardando_aprovacao.
