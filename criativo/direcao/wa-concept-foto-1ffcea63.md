@@ -1,0 +1,22 @@
+# WA Concept · foto 05/12 · "Manutenção antes das festas" (bloco 1ffcea63)
+
+> Manu, 04/12/2026. Post amanhã; a Dani perguntou no bloco "As opções de fotos, vcs tem?".
+> Resposta à cliente é da Lari/Samuel, não minha.
+
+## Foto escolhida (banco real da WA, Drive > WA Concept > 2026 > 2026-10 > 02_Editados > Fotos)
+- **Principal: Tezza-7000.** Mãos da profissional isolando o fio com as duas pinças, protetor de
+  gel, perfil da cliente de olhos fechados. É a opção do roteiro "mãos da profissional durante uma
+  manutenção": mostra o procedimento, não a pessoa. Luz suave, fundo claro em cima à esquerda.
+- **Reserva 1: Tezza-6301** (mesmo momento, mais fechado no olho).
+- **Reserva 2: Tezza-7921** (resultado de olhos abertos, close; se a Dani preferir resultado).
+- Cópias em `Shared\wa-concept\foto-1ffcea63\` (arquivos 1920x1080 com rotação EXIF: abrir já
+  em pé, 1080x1920).
+- Nenhuma foi usada em post da WA de out-dez no painel (conferido em 04/12).
+
+## Arte (Designer)
+- 1080x1350 (4:5). Recorte: mãos, pinças e olho no centro/terço de cima; corta o excesso de baixo.
+- Texto: "Sua manutenção antes das festas." Sofia Pro Semibold, Taiga #4a594e, no claro do canto
+  de cima à esquerda. Se não ficar legível, faixa Candle #f5eee3 ou Vanilla #eee4c9 no topo.
+- Sem filtro, sem retoque de pele, sem enfeite de Natal (a WA não faz ação de Natal).
+- Logo só se for o branco, pequeno, em área tratada; pode ficar sem.
+- Fluxo: Designer → Revisor → painel (bloco 1ffcea63) → Samuel envia para a Dani aprovar.
