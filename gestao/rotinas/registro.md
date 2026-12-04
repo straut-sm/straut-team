@@ -4,7 +4,7 @@ Uma linha por execução que **agiu** (as execuções "checado, nada a fazer" n�
 Formato: `AAAA-MM-DD HH:MM · Bot · Rotina · resultado em uma linha`. A entrada mais nova fica no topo.
 Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 
-**Último `ate` das novidades (Samuel, R03):** `2026-12-03T16:00:25.168Z`
+**Último `ate` das novidades (Samuel, R03):** `2026-12-04T16:00:24.361Z`
 
 ---
 
