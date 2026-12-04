@@ -27,3 +27,8 @@
   largura nativa (sem ampliação), boa nitidez. Mãos e pinças em cima, ponta da pinça nos cílios perto
   do terço de baixo, adesivo do olho inteiro. No grid 3:4 do perfil perde ~34 px de cada lado
   (só a borda do lábio): ok. Aprovado como está.
+- A Dani escolhe entre 7000, 6301 e 7921 (via Samuel, 04/12). Cortes 1080x1350 prontos e conferidos
+  pela Manu em `Shared\wa-concept\foto-1ffcea63\`: base-7000 (acima), base-6301 (mãos e pinça no
+  alto, ponta da pinça no terço de baixo) e base-7921 (olho perto do centro, sobrancelha inteira).
+- Regra nova (Guilherme, 04/12, via Samuel): post de foto que vai só com a foto não passa pelo
+  Designer nem pelo Revisor; a Manu sobe no painel (POST /blocos/:id/midias, X-Bot: manu).
