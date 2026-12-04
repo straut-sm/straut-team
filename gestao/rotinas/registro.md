@@ -29,3 +29,4 @@ Veja [`referencias/rotinas-seguras.md`](../../referencias/rotinas-seguras.md).
 2026-11-30 07:03 · Analista · R19 · parcial: reels de 45 dias gravados e conferidos (WA 11, Dr. José 13); posts de feed e seguidores NÃO atualizados (retorno do mLabs não pôde ser salvo em arquivo).
 
 - 2026-12-04 · R03 (continuação) · WA: Guilherme aceitou os ajustes do Copy (revisados pelo Revisor). e9ec2213 título/frase 2/legenda sem "curvatura" (molde); f3740c42 com o roteiro da Dani palavra por palavra e legenda nova. Painel atualizado (PATCH), seguem aguardando_aprovacao; Lari avisa a Dani. 1ffcea63: Manu escolheu a foto (Tezza-7000), Designer monta → Revisor → bloco; resposta à Dani quando a arte subir.
+- 2026-12-04 · WA 1ffcea63 "Manutenção antes das festas": Guilherme aprovou e moveu para 04/12; Samuel agendou no mLabs (Instagram) para 19:00, foto Tezza-6301 escolhida pela Dani. Sem duplicata. Comentário no bloco.
