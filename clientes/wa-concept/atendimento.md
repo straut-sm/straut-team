@@ -7,7 +7,6 @@ Semana de: 2026-11-30 (segunda-feira)
 
 | Tipo | Limite | Enviados | Datas |
 |---|---|---|---|
-| 2026-12-04 | Aprovação de e9ec2213 (07/12) e f3740c42 (09/12) após ajustes; pergunta "as opções de fotos, vcs tem?" de 1ffcea63 | Cliente (Dani) / Samuel | Pedido enviado 13:08; opções de foto enviadas 13:45 (Opção 1 = Tezza-6301, Opção 2 = Tezza-7921, atual Tezza-7000); aprovado até 18h sai hoje. Ao responder, passar a foto escolhida ao Samuel |
 | Avisos | 3 | 1 | 2026-11-30 |
 | Sugestão: reels viral | 1 | 0 | |
 | Sugestão: stories da semana | 1 | 1 | 2026-11-30 |
@@ -24,6 +23,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 ## Casos em aberto
 | Data | Assunto | Com quem está | Situação |
 |---|---|---|---|
+| 2026-12-04 | Aprovação de e9ec2213 (07/12) e f3740c42 (09/12) após ajustes; foto de 1ffcea63 | Cliente (Dani) / Samuel | Pedido enviado 13:08; opções de foto enviadas 13:45. Dani (14:38) escolheu a Opção 1 (Tezza-6301), repassado ao Samuel. Aprovação dos posts no painel ainda não confirmada no WhatsApp |
 | 2026-12-04 | Produção de 05/12: Dani (11:29, áudio) aceita a Letícia Franquis no lugar da Bia se o Gui garantir a qualidade; pede que a Letícia siga o padrão dos outros anos (vídeos de Natal e Ano Novo nos destaques arquivados do perfil do estúdio, mesma música e formato). Lista de gravação ainda sem aprovação | Guilherme (responder e orientar a Letícia) | Sem resposta da straut até 13h |
 | 2026-12-04 | Aprovação da lista de gravação da produção de 05/12 (link enviado 11:04) | Cliente (Dani) | Aguardando aprovação hoje |
 | 2026-12-02 | Recorde R09 (Analista): reels de 27/11 com 977 visualizações (634 de alcance), maior dos últimos 90 dias e 65,4% acima da média de 30 dias | Guilherme | Aguardando ok do Guilherme para avisar a Dani; nada enviado |
@@ -43,6 +43,7 @@ Não repita estes textos. Ao enviar uma nova, acrescente no topo e apague a mais
 
 ## Resumos de interações
 Formato: `AAAA-MM-DD · assunto · desfecho`. A entrada mais nova fica no topo.
+- 2026-12-04 · Lari (visto às 15h): Dani (14:38) respondeu à "Opção 1" com "Gosto dessa": escolheu a Tezza-6301 para o post Manutenção antes das festas (1ffcea63) · repassado ao Samuel e relatado ao Guilherme.
 - 2026-12-04 · Lari (13:45, pedido urgente do Guilherme via Samuel): respondida a pergunta da Dani "as opções de fotos, vcs tem?" do post 1ffcea63 (Manutenção antes das festas): texto com o link do bloco + 2 fotos (Opção 1 = Tezza-6301, Opção 2 = Tezza-7921; a do post é a Tezza-7000); dito que, aprovado até 18h, sai hoje, senão amanhã · entregue, aguardando a escolha.
 - 2026-12-04 · Lari (13:08, pedido do Guilherme via Samuel): avisada a Dani dos ajustes aceitos (e9ec2213, 07/12 lash lifting: "curvatura" virou "molde"; f3740c42, 09/12, gravação de 05/12: roteiro dela palavra por palavra e legenda nova), pedindo aprovar os dois no painel · entregue, aguardando. Resposta sobre as opções de foto de 1ffcea63 fica para quando a arte estiver no bloco (Samuel avisa). Áudio dela das 11:29 (Letícia/referências) segue sem resposta da straut.
 - 2026-12-04 · Lari (visto às 13h): Dani mandou áudio às 11:29 (transcrito) respondendo ao Guilherme: tudo bem a Letícia ir no lugar da Bia se o Gui garantir que os conteúdos fiquem bons (no ano passado outra agência mandou outra pessoa e não gostou); pede que a Letícia siga os vídeos de Natal e Ano Novo dos outros anos (destaques arquivados do perfil do estúdio; mesma linha, música escolhida, "marca registrada") · relatado ao Guilherme com resposta sugerida, nada enviado. Não falou da lista de gravação.
