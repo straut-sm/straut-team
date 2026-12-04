@@ -41,8 +41,11 @@ calendário do mês, as perguntas para a cliente e o pedido de roteiros ao Copy.
    [`modelos/pedido-de-producao.md`](../modelos/pedido-de-producao.md):
    - **Quantidade = meta de posts por mês da cliente no painel.** Outro número? Avise o Samuel.
    - Escolha da pauta as ideias do mês e varie os formatos conforme o posicionamento.
-   - **Datas:** distribua conforme `estrategia/dias-e-formatos.md`. Não repita os mesmos dias da
-     semana toda semana. **Sábado pode. Domingo, só para uma data comemorativa que cai no domingo.**
+   - **Datas:** divida a meta do mês pelas semanas do mês e distribua por igual (ex.: 16 posts =
+     ~4 por semana; 12 posts = ~3 por semana), para manter o espaçamento equilibrado (regra de
+     04/12/2026, vale a partir das próximas pautas). Distribua os dias conforme
+     `estrategia/dias-e-formatos.md`, sem repetir os mesmos dias da semana toda semana. **Sábado
+     pode. Domingo, só para uma data comemorativa que cai no domingo.**
    - **Ambiente:** roteiros viáveis no espaço e na rotina real da cliente. Nada de produção externa,
      cenário montado, figurino ou objetos de outras marcas, a não ser que o Guilherme peça.
    - Aproveite o material disponível (cortes, lives, posts que foram bem) conforme
