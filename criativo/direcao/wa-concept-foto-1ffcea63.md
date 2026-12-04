@@ -20,3 +20,10 @@
 - Sem filtro, sem retoque de pele, sem enfeite de Natal (a WA não faz ação de Natal).
 - Logo só se for o branco, pequeno, em área tratada; pode ficar sem.
 - Fluxo: Designer → Revisor → painel (bloco 1ffcea63) → Samuel envia para a Dani aprovar.
+
+## Mudança de 04/12 (Guilherme): só a foto
+- Vai SÓ a foto, sem título nem texto na imagem (o título fica só na legenda). Arte com faixa e frase descartada.
+- Corte conferido pela Manu: `Shared\wa-concept\foto-1ffcea63\base-7000-1080x1350.jpg`, 1080x1350,
+  largura nativa (sem ampliação), boa nitidez. Mãos e pinças em cima, ponta da pinça nos cílios perto
+  do terço de baixo, adesivo do olho inteiro. No grid 3:4 do perfil perde ~34 px de cada lado
+  (só a borda do lábio): ok. Aprovado como está.
