@@ -33,9 +33,10 @@ Organize por cliente e por data.
 ### Roteiro de vídeo ([`modelos/roteiro-reels.md`](../modelos/roteiro-reels.md))
 - **Gancho:** crie **3 opções**, escolha a melhor e coloque **só ela** no roteiro e no painel. As
   outras ficam no seu arquivo de trabalho. Vale também para a capa do carrossel e o texto da foto.
-- **Vídeo com fala:** o roteiro completo, pronto para o teleprompter, com a CTA dentro da fala.
-  Depois, "o que gravar" em tópicos.
-- **Vídeo sem fala:** lista de cenas essenciais em tópicos, na ordem da edição, mais 2 frases de
+- **Vídeo com fala:** no campo `roteiro`, só a fala completa, pronta para o teleprompter, com a CTA
+  dentro da fala. O "o que gravar" (cenas, enquadramento, cenário, tom) vai em tópicos no campo
+  `direcionamento` do painel, e não no roteiro.
+- **Vídeo sem fala:** no `direcionamento`, a lista de cenas essenciais em tópicos, na ordem da edição, mais 2 frases de
   apoio para o texto na tela e sugestões de música. A CTA vai na legenda.
 - **Conteúdo:** responda ao que o título promete e mostre o benefício de fazer com a cliente, e não
   em outro lugar. Mais profundo e criativo. Não é comercial: sem logo no fim, sem cena encenada e sem

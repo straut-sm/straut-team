@@ -120,13 +120,18 @@ Content-Type: application/json   # nas escritas
   "link": "https://painel.strautmarketing.com/c/jose-erasmo?bloco=<id>",
   "data": "2026-12-03", "titulo": "...", "formato": "roteiro | reels | carrossel | foto",
   "formato_planejado": "reels | carrossel | foto | null", "status": "em_producao | aguardando_aprovacao | ajuste_sugerido | aprovado | publicado",
-  "legenda": "...", "roteiro": "...", "link_instagram": "https://www.instagram.com/reel/... | null",
+  "legenda": "...", "roteiro": "só a fala", "direcionamento": "como gravar", "link_instagram": "https://www.instagram.com/reel/... | null",
   "midias": [{ "id": "uuid", "tipo": "video | capa | imagem", "url": "link temporário (1 h)", "google_drive": true }],
   "tem_video": true, "tem_capa": false,
-  "sugestao_pendente": { "campo": "legenda | roteiro", "original": "...", "proposta": "...", "em": "ISO" },
+  "sugestao_pendente": { "em": "ISO", "alteracoes": [{ "campo": "roteiro | legenda", "original": "...", "proposta": "..." }] },
   "comentarios_nao_lidos": 0
 }
 ```
+**Roteiro e direcionamento (desde 04/12/2026):** `roteiro` tem só o que a cliente vai falar; `direcionamento` tem as
+orientações de gravação (enquadramento, cenário, roupa, tom, o que mostrar). A cliente vê o direcionamento, mas não
+sugere mudanças nele. A sugestão da cliente pode mexer no roteiro e na legenda ao mesmo tempo: `alteracoes` traz um
+item por campo, e aceitar aplica os dois.
+
 `GET /blocos/:id` traz também `comentarios` (`em, autor, bot, interno, lido, texto`) e `historico`
 (`em, autor, bot, acao`).
 
@@ -152,8 +157,8 @@ Exemplos das rotinas:
 ### Escrita
 | Rota | Corpo | Regras |
 |---|---|---|
-| `POST /clientes/:slug/blocos` | `{ "data": "AAAA-MM-DD", "formato": "roteiro", "formato_planejado": "carrossel", "titulo": "...", "roteiro": "...", "legenda": "..." }` | Só `data` é obrigatória (`formato` padrão: roteiro). Nasce `em_producao`. Devolve 201 com o bloco |
-| `PATCH /blocos/:id` | Qualquer um de `titulo`, `legenda`, `roteiro`, `data`, `link_instagram` | Em qualquer status. Guarda a versão anterior no histórico (o Guilherme pode desfazer) |
+| `POST /clientes/:slug/blocos` | `{ "data": "AAAA-MM-DD", "formato": "roteiro", "formato_planejado": "carrossel", "titulo": "...", "roteiro": "...", "direcionamento": "...", "legenda": "..." }` | Só `data` é obrigatória (`formato` padrão: roteiro). Nasce `em_producao`. Devolve 201 com o bloco |
+| `PATCH /blocos/:id` | Qualquer um de `titulo`, `legenda`, `roteiro`, `direcionamento`, `data`, `link_instagram` | Em qualquer status. Guarda a versão anterior no histórico (o Guilherme pode desfazer) |
 | `POST /blocos/:id/upload-url` | `{ "arquivos": [{ "extensao": "jpg" }, ...] }` (1 a 20) | Aceita jpg, jpeg, png, webp, heic, gif, mp4, mov, m4v, webm. Devolve `caminho` e `upload_url` de cada um |
 | *(envio do arquivo)* | `PUT <upload_url>` com o arquivo no corpo e o `Content-Type` dele | Direto no armazenamento, sem chave |
 | `POST /blocos/:id/midias` | `{ "tipo": "imagem", "caminhos": ["..."] }` ou `{ "tipo": "video", "link_drive": "https://drive.google.com/file/d/.../view" }` | Imagens só em carrossel/foto; vídeo e capa só em reels. Confere que o arquivo foi enviado. **Não substitui**: se o bloco já tem vídeo, capa ou foto, devolve 409; apague a atual antes (vai para a lixeira) |
@@ -162,7 +167,7 @@ Exemplos das rotinas:
 | `POST /blocos/:id/enviar-para-aprovacao` | — | Só a partir de `em_producao`. **Fase de testes: só com o ok do Guilherme** |
 | `POST /blocos/:id/comentarios` | `{ "texto": "..." }` | **Comentário interno**: só a Straut vê, a cliente não. Para falar com a cliente, use a Lari pelo WhatsApp |
 | `POST /blocos/:id/publicar` | — | Só posts (não roteiros) com status `aprovado` → `publicado` |
-| `POST /blocos/:id/aceitar-sugestao` | — | Só com sugestão pendente (`ajuste_sugerido`): aplica o texto da cliente e o bloco fica `aprovado`. Guarda a versão anterior |
+| `POST /blocos/:id/aceitar-sugestao` | — | Só com sugestão pendente (`ajuste_sugerido`): aplica o texto da cliente (roteiro e/ou legenda) e o bloco fica `aprovado`. Guarda a versão anterior |
 | `DELETE /blocos/:id` | — | Manda o bloco para a **Lixeira** (30 dias). Some do painel, da página da cliente e da API |
 | `DELETE /blocos/:id/midias/:midiaId` | — | Manda a mídia para a **Lixeira** (30 dias) |
 
@@ -176,8 +181,8 @@ A **Analista** é a única que busca números no mLabs e grava no painel. Os out
 
 | Rota | Corpo | Observações |
 |---|---|---|
-| `GET /clientes/:slug/metricas?dias=90` | — | `sincronizado_em` (sem ele, `aguardando_sincronizacao: true` e nada mais); `resumo_do_mes` (período e comparação, `posts`, `alcance_medio` e `_variacao_pct`, `seguidores`, `seguidores_ganhos`, `salvamentos`, `compartilhamentos`, `media_alcance_90_dias`, `posts_com_estrela_no_mes`); `top3` (com `motivo`); `posts` dos últimos `dias` (até 150), cada um com `alcance, visualizacoes, curtidas, comentarios, salvamentos, compartilhamentos, estrela, bloco_id`; `seguidores` por dia |
-| `PUT /clientes/:slug/metricas` | `{ "perfil_mlabs": "ext_...", "posts": [{ "link": "https://www.instagram.com/reel/...", "publicado_em": "2026-11-24T20:37:06Z", "formato": "reels \| carrossel \| foto", "alcance": 0, "visualizacoes": 0, "curtidas": 0, "comentarios": 0, "salvamentos": 0, "compartilhamentos": 0, "legenda": "...", "motivo": "..." }], "seguidores": [{ "data": "AAAA-MM-DD", "seguidores": 1198 }] }` | **Só a Analista.** Grava ou atualiza (pelo link do post e pela data); nunca apaga. `formato` aceita também os tipos do mLabs (`video`, `reel`, `carousel`, `image`). `motivo` é opcional: use só nos 3 melhores do mês que ainda não têm motivo; **um motivo escrito pela Straut nunca é trocado** (volta em `motivos_mantidos`). Até 500 posts e 400 dias por envio. Marca a cliente como sincronizada (sem isso, os gráficos dela ficam desfocados) |
+| `GET /clientes/:slug/metricas?dias=90` | — | `sincronizado_em` (sem ele, `aguardando_sincronizacao: true` e nada mais); `resumo_do_mes` (período e comparação, `posts`, `alcance_medio` e `_variacao_pct`, `visualizacoes` (soma do mês) e `_variacao_pct`, `seguidores`, `seguidores_ganhos`, `salvamentos`, `compartilhamentos`, `media_alcance_90_dias`, `posts_com_estrela_no_mes`); `top3` (com `motivo`); `posts` dos últimos `dias` (até 150), cada um com `alcance, visualizacoes, curtidas, comentarios, salvamentos, compartilhamentos, estrela, bloco_id`; `seguidores` por dia |
+| `PUT /clientes/:slug/metricas` | `{ "perfil_mlabs": "ext_...", "posts": [{ "link": "https://www.instagram.com/reel/...", "publicado_em": "2026-11-24T20:37:06Z", "formato": "reels \| carrossel \| foto", "alcance": 0, "visualizacoes": 0 (sempre mande: aparece no painel), "curtidas": 0, "comentarios": 0, "salvamentos": 0, "compartilhamentos": 0, "legenda": "...", "motivo": "..." }], "seguidores": [{ "data": "AAAA-MM-DD", "seguidores": 1198 }] }` | **Só a Analista.** Grava ou atualiza (pelo link do post e pela data); nunca apaga. `formato` aceita também os tipos do mLabs (`video`, `reel`, `carousel`, `image`). `motivo` é opcional: use só nos 3 melhores do mês que ainda não têm motivo; **um motivo escrito pela Straut nunca é trocado** (volta em `motivos_mantidos`). Até 500 posts e 400 dias por envio. Marca a cliente como sincronizada (sem isso, os gráficos dela ficam desfocados) |
 
 Rotina da Analista (seg a sex, 9h): para cada cliente com perfil no mLabs, busque os posts e reels
 publicados dos **últimos 45 dias** e o crescimento de seguidores, e mande tudo num `PUT` só por cliente.
