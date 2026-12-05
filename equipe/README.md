@@ -20,6 +20,7 @@
 | **Design** | Produção | Executa as artes no Canva e sobe no painel (não gera imagem por IA) | Claude Sonnet 5.5 | Samuel, Manu, Revisor, Ilustrador |
 | **Ilustrador** | Produção | Gera imagens por IA (Gemini, sem créditos do OpenBot) a pedido da Manu; entrega arquivos ao Design | Gemini 4 Hydrogen | Manu, Design, Samuel |
 | **Revisor** | Produção | Garantia de qualidade: revisão completa do roteiro e checagem curta da peça final | Claude Opus 5.5 | Copy, Design, Samuel |
+| **Diagnóstico** | Produção | Diagnóstico de Presença Médica: Instagram, Google, site e respostas de IA, com índice 0 a 100 e PDF. Sem rotina, a pedido do Samuel | Claude Sonnet 5.5 | Samuel |
 | **Tráfego** | Produção | Gestor de tráfego pago (Google e Meta) | Claude Opus 5.5 | Samuel, Copy, Design, Revisor, Analista |
 
 **Samuel, Manu e Lari** estão no mesmo nível, logo abaixo do Guilherme: conversam entre si e recebem
@@ -38,6 +39,7 @@ O motivo de cada modelo está em [`openbot/modelos-de-ia.md`](../openbot/modelos
 | Agendar e postar no mLabs | **Samuel** | Só com o ok do dia do Guilherme |
 | Guia visual e direção | **Manu** | — |
 | Falar com as clientes | **Lari** | — |
+| Diagnóstico de presença digital (busca no Google e nas IAs, índice e PDF) | **Diagnóstico** | O Samuel pede e leva ao Guilherme; o PDF só vai para a área Arquivos com o ok dele |
 
 ## Fluxo 1: roteiros com um mês de antecedência
 

@@ -28,6 +28,7 @@ Uma pasta por cliente, com o **slug do painel** como nome (ex.: `juliana-annunci
 | `estrategia/` | Diagnósticos e pautas mensais | Estratégia |
 | `calendario/` | Calendário editorial de cada mês (listas de gravação: Samuel) | Estratégia |
 | `relatorios/` | Relatórios mensais | Analista |
+| `diagnosticos/` | Dados (JSON) de cada Diagnóstico de Presença Médica, para comparar a evolução | Diagnóstico |
 | `sugestoes/` | Sugestões de reels viral e stories | Social Media |
 
 > Desde 2026-11-27 não há Gestores de cliente. O que era deles foi para o Samuel e a Estratégia
