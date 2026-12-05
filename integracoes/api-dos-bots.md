@@ -48,7 +48,8 @@ Todo bloco retornado deve trazer um **`link`** para abrir aquele conteúdo diret
 O painel já abre o bloco por esse link (verificado em 2026-11-26).
 
 **A API nunca devolve** dados de acesso ou financeiros da cliente (senha da página, dia de pagamento),
-os arquivos da cliente (contratos) nem chaves do sistema.
+nem chaves do sistema. **Atualizado em 2026-12-05:** os documentos da cliente (área Arquivos) podem ser
+listados, baixados e enviados (só PDF) pelos bots; veja "Documentos da cliente" em "Como usar".
 
 Melhorias sugeridas para depois da primeira versão (rota de novidades, marca "agendado no mLabs",
 registro das ações dos bots): veja [`passagem-straut-brain.md`](passagem-straut-brain.md), seção 4.
@@ -67,7 +68,7 @@ registro das ações dos bots): veja [`passagem-straut-brain.md`](passagem-strau
 
 ### Fora da API (só o Guilherme, pelo painel)
 **Atualizado em 2026-11-26:** aprovar, recusar sugestões da cliente, restaurar versões, restaurar ou
-apagar de vez itens da Lixeira, editar o cadastro da cliente, ativar ou desativar páginas, arquivos da cliente.
+apagar de vez itens da Lixeira, editar o cadastro da cliente, ativar ou desativar páginas, apagar documentos da cliente.
 
 ## Quem usa o quê (garantido pelas instruções)
 | Bot | Usa |
@@ -225,6 +226,22 @@ tendências", que junta as semanas pendentes de todas as clientes).
 **Lixeira:** o Guilherme vê tudo o que foi apagado no botão **Lixeira** do painel, com quem apagou
 (ex.: "bot samuel") e quantos dias faltam, e pode restaurar. Depois de 30 dias o item e
 os arquivos são apagados de vez por uma rotina diária. Os bots não restauram nem apagam de vez.
+
+### Documentos da cliente (área Arquivos)
+**Desde 2026-12-05.** Os bots listam e baixam todos os documentos da cliente e enviam PDFs novos, que
+aparecem para a cliente na área Arquivos, como os enviados pelo painel. **Apagar documentos é só pelo
+painel** (não existe DELETE aqui).
+
+| Rota | Corpo | Regras |
+|---|---|---|
+| `GET /clientes/:slug/documentos?tipo=` | — | Mais recentes primeiro. Cada item: `id, nome, tipo, tamanho_bytes, criado_em`. `tipo` (opcional): `contrato, apresentacao, documento, video, foto` |
+| `GET /documentos/:id` | — | Os dados do documento e um `download_url` válido por 10 minutos (`link_valido_por_segundos`). Para ler o conteúdo, baixe por esse link |
+| `POST /clientes/:slug/documentos/upload-url` | `{ "nome": "Planejamento dezembro.pdf" }` | **Só PDF.** Devolve `caminho` e `upload_url` |
+| (envio) | `PUT upload_url` com o PDF e `Content-Type: application/pdf` | Direto no armazenamento, sem a chave da API |
+| `POST /clientes/:slug/documentos` | `{ "caminho": "...", "nome": "Planejamento dezembro.pdf", "tipo": "documento \| apresentacao \| contrato" }` | Registra o PDF na área Arquivos (`tipo` padrão: `documento`). 409 se o PUT ainda não foi feito ou se o caminho já foi registrado; 400 se o arquivo enviado não for PDF. Devolve 201 com o documento |
+
+**Cuidado:** os documentos podem ter contratos e dados da cliente. Use o conteúdo só para o trabalho e
+nunca copie para o `straut-team` senhas, contratos, valores, dados bancários, CPF, endereço ou dados de pacientes.
 
 ### O que fica registrado
 - **Histórico do bloco:** autor "Straut" e o nome do bot numa coluna própria (`block_history.bot`). No
