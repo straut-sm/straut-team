@@ -5,6 +5,7 @@ Formato: `AAAA-MM-DD · decisão · motivo / contexto`. A entrada mais nova fica
 
 ---
 
+- 2026-12-04 · **Visualizações no painel** (Guilherme): campo pronto (`visualizacoes` no PUT /clientes/:slug/metricas, somado no resumo do mês). A R19 da Analista manda o dado de cada post de feed e reels a partir de 07/12 (primeira execução regrava os últimos 45 dias); dado ausente no mLabs não vira 0, ela avisa o Samuel.
 - 2026-12-04 · **Post de foto sem Designer nem Revisor** (Guilherme, para reduzir retrabalho): em post de foto, a Manu decide se vai só a foto ou design, com preferência para só a foto; sendo só foto, a própria Manu sobe no painel (POST /blocos/:id/midias, X-Bot: manu), sem passar pelo Designer nem pelo Revisor.
 - 2026-12-04 · **WA 1ffcea63 "Manutenção antes das festas"** (Guilherme): arte com frase recusada; vai só a foto (Tezza-7000), título só na legenda. Opções 6301 e 7921 oferecidas à Dani. Se ela aprovar até 18h de 04/12, o post muda para 04/12 e é agendado às 19h (autorizado); senão fica em 05/12.
 - 2026-12-04 · **Calendário: posts distribuídos por semana** (Guilherme): a meta do mês é dividida pelas semanas do mês (16 posts = ~4 por semana; 12 = ~3 por semana), para um espaçamento equilibrado. Vale a partir das próximas pautas (Estratégia avisada; nada muda agora).
